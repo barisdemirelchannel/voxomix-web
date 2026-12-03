@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <script>/*tema*/(function(){var r=document.documentElement,D="dark",K="voxomix_theme";function paint(d){var m=document.querySelector('meta[name="theme-color"]');if(m)m.content=d?"#08080a":"#faf8f4";}try{if(localStorage.getItem(K)===D){r.setAttribute("data-theme",D);}}catch(e){}paint(r.getAttribute("data-theme")===D);document.addEventListener("click",function(e){var b=e.target&&e.target.closest?e.target.closest("#theme-toggle"):null;if(!b)return;var dark=r.getAttribute("data-theme")===D;if(dark){r.removeAttribute("data-theme");}else{r.setAttribute("data-theme",D);}try{localStorage.setItem(K,dark?"light":D);}catch(x){}paint(!dark);});})();</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Akkorde transponieren: Schritt für Schritt erklärt — VoxoMix</title>
+  <meta name="description" content="Akkorde transponieren für deine Stimme: Halbtöne zählen, jeden Grundton verschieben, Kapo berechnen und mit dem Gehör prüfen. Mit Beispieltabellen im Artikel.">
+  <meta name="keywords" content="Akkorde transponieren, Akkorde eines Songs transponieren, Akkorde transponieren Gitarre, Akkorde transponieren Klavier, Kapo berechnen, Transponiertabelle">
+  <link rel="canonical" href="https://voxomix.com/de/blog/akkorde-eines-songs-transponieren">
+  <link rel="alternate" hreflang="tr" href="https://voxomix.com/blog/sarkinin-akorlarini-transpoze-etme">
+  <link rel="alternate" hreflang="en" href="https://voxomix.com/en/blog/how-to-transpose-the-chords-of-a-song">
+  <link rel="alternate" hreflang="es" href="https://voxomix.com/es/blog/como-transportar-los-acordes-de-una-cancion">
+  <link rel="alternate" hreflang="fr" href="https://voxomix.com/fr/blog/transposer-les-accords-dune-chanson">
+  <link rel="alternate" hreflang="de" href="https://voxomix.com/de/blog/akkorde-eines-songs-transponieren">
+  <link rel="alternate" hreflang="it" href="https://voxomix.com/it/blog/trasportare-gli-accordi-di-una-canzone">
+  <link rel="alternate" hreflang="x-default" href="https://voxomix.com/blog/sarkinin-akorlarini-transpoze-etme">
+  <meta name="theme-color" content="#faf8f4">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="VoxoMix">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:url" content="https://voxomix.com/de/blog/akkorde-eines-songs-transponieren">
+  <meta property="og:title" content="Akkorde transponieren: Wie bringst du einen Song in deine Tonart?">
+  <meta property="og:description" content="Halbtöne zählen, jeden Akkord gleich weit verschieben, Kapo berechnen. So transponierst du die Akkorde eines Songs in deine Tonart.">
+  <meta property="og:image" content="https://voxomix.com/assets/blog/sarkinin-akorlarini-transpoze-etme-og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="article:published_time" content="2026-12-03">
+  <meta property="article:modified_time" content="2026-12-03">
+  <meta property="article:author" content="VoxoMix">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Akkorde transponieren: Wie bringst du einen Song in deine Tonart?">
+  <meta name="twitter:description" content="Halbtöne zählen, jeden Akkord gleich weit verschieben, Kapo berechnen. So transponierst du die Akkorde eines Songs in deine Tonart.">
+  <meta name="twitter:image" content="https://voxomix.com/assets/blog/sarkinin-akorlarini-transpoze-etme-og.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "Akkorde transponieren: Wie bringst du einen Song in deine Tonart?",
+        "description": "Akkorde transponieren für deine Stimme: Halbtöne zählen, jeden Grundton verschieben, Kapo berechnen und mit dem Gehör prüfen. Mit Beispieltabellen im Artikel.",
+        "image": "https://voxomix.com/assets/blog/sarkinin-akorlarini-transpoze-etme-og.png",
+        "datePublished": "2026-12-03",
+        "dateModified": "2026-12-03",
+        "inLanguage": "de",
+        "author": {
+          "@type": "Organization",
+          "name": "VoxoMix",
+          "url": "https://voxomix.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "VoxoMix",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://voxomix.com/icon-512.png"
+          }
+        },
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://voxomix.com/de/blog/akkorde-eines-songs-transponieren"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Startseite",
+            "item": "https://voxomix.com/de/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://voxomix.com/de/blog"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Akkorde transponieren",
+            "item": "https://voxomix.com/de/blog/akkorde-eines-songs-transponieren"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Wird ein Mollakkord beim Transponieren zu Dur?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nein. Alle Töne des Akkords wandern gleich weit: Der Grundton ändert sich, der Akkordtyp bleibt gleich. Zwei Halbtöne tiefer wird aus F#m ein Em und aus A7 ein G7."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "In welchen Bund kommt der Kapo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Zähle von der gewünschten Tonart zurück bis zur Tonart der Griffe, die dir liegen. Soll es in A klingen, während du G-Griffe spielst, beträgt der Abstand zwei Halbtöne. Der Kapo kommt also in den 2. Bund."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Ist es dasselbe, die Tonart einer Aufnahme zu ändern und Akkorde zu transponieren?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Es sind zwei Seiten derselben Verschiebung. Das eine bewegt den Klang der Aufnahme, das andere die Akkorde, die du spielst. Willst du zur Aufnahme spielen, verschiebe beides um dieselbe Zahl."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Wie transponiere ich Akkorde für Saxofon oder Klarinette?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Für B-Klarinette, B-Trompete und Tenorsaxofon schreibst du die klingenden Akkorde zwei Halbtöne höher. Für das Es-Altsaxofon zählst du drei Halbtöne abwärts. So passen die notierten Akkordnamen zu den Noten des Instruments. Das B im Instrumentennamen ist das deutsche B, international Bb."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Kann ich in VoxoMix mit dem kostenlosen Tarif transponieren?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nein, das Transponieren gibt es ab dem Tarif Basic. Im kostenlosen Tarif siehst du die Klavierakkorde des Songs und verschiebst sie mit der Tonliste aus diesem Artikel von Hand."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Wird mein Song auf einen Server hochgeladen?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nein. Kanaltrennung und Akkorderkennung laufen auf deinem Mac (Apple Silicon) oder deinem Computer mit Windows 10/11. Für die erste Anmeldung und die Lizenzprüfung brauchst du Internet. Außerdem wird das Modell für die Songtext-Transkription bei der ersten Nutzung einmalig heruntergeladen."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/style.css">
+  <style>
+    .breadcrumb { max-width: 820px; margin: 0 auto; padding: 20px 32px 0; font-size: 13px; color: var(--muted); }
+    .breadcrumb a { color: var(--muted); }
+    .breadcrumb a:hover { color: var(--text); }
+    .legal-content h3 { font-size: 16px; margin: 22px 0 8px; color: var(--text); font-weight: 700; }
+    .legal-content img { width: 100%; height: auto; border: 1px solid var(--border); border-radius: 12px; margin: 22px 0 6px; display: block; }
+    .legal-content blockquote {
+      margin: 20px 0; padding: 14px 18px; border-left: 3px solid var(--accent);
+      background: var(--surface2); border-radius: 0 10px 10px 0; color: var(--muted); font-size: 15px; line-height: 1.7;
+    }
+    .legal-content strong { color: var(--text); }
+    .post-meta { color: var(--muted); font-size: 13px; margin-bottom: 6px; }
+    .toc { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 20px 24px; margin: 24px 0 28px; }
+    .toc strong { display: block; color: var(--text); margin-bottom: 10px; font-size: 15px; }
+    .toc ul { list-style: none; padding-left: 0; margin: 0; columns: 2; column-gap: 28px; }
+    .toc li { margin-bottom: 8px; break-inside: avoid; }
+    .toc a { color: var(--muted); font-size: 14px; }
+    .toc a:hover { color: var(--accent); }
+    .cta-box {
+      margin: 34px 0 8px; padding: 24px 26px; text-align: center;
+      background: linear-gradient(135deg, rgba(108,92,231,0.15), rgba(0,184,148,0.10));
+      border: 1px solid var(--border); border-radius: 16px;
+    }
+    .cta-box p { color: var(--text) !important; font-size: 16px; margin-bottom: 14px; }
+    .cta-box .btn-primary { display: inline-block; }
+    @media (max-width: 640px) { .toc ul { columns: 1; } .breadcrumb { padding: 16px 20px 0; } }
+  </style>
+  <script defer src="/assets/analytics.js?v=4"></script>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+</head>
+<body>
+
+<nav>
+  <a href="/de/" class="nav-logo">
+    <img class="brand-mark brand-light" src="/assets/logo-yatay.svg" alt="VoxoMix" width="111" height="26">
+    <img class="brand-mark brand-dark" src="/assets/logo-yatay-koyu.svg" alt="VoxoMix" width="111" height="26">
+  </a>
+  <div class="nav-links">
+    <a href="/de/#features" data-i18n="nav.features">Funktionen</a>
+    <a href="/de/#plans" data-i18n="nav.plans">Tarife</a>
+    <a href="/de/blog">Blog</a>
+    <a href="/de/hakkimizda" data-i18n="nav.about">Über uns</a>
+  </div>
+  <a href="https://voxomix.com/blog/sarkinin-akorlarini-transpoze-etme" class="nav-lang" hreflang="tr" onclick="try{localStorage.setItem('voxomix_site_lang','tr')}catch(e){}">TR</a>
+  <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Tema" data-i18n-aria="nav.theme">
+    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+  <a href="/de/#download" class="nav-cta" data-i18n="nav.cta">Producer 7 Tage kostenlos testen</a>
+</nav>
+
+<div class="breadcrumb" aria-label="Breadcrumb">
+  <a href="/de/">Startseite</a> › <a href="/de/blog">Blog</a> › <span>Akkorde transponieren</span>
+</div>
+
+<div class="page-header">
+  <h1>Akkorde transponieren: Wie bringst du einen Song in deine Tonart?</h1>
+  <p>Vom Zählen der Halbtöne bis zum Kapo: der einfache Weg mit Beispieltabellen</p>
+</div>
+
+<div class="section" style="padding-top:0">
+  <article class="legal-content">
+    <div class="post-meta">Veröffentlicht: 3. Dezember 2026 · Lesezeit ~7 Min.</div>
+
+<p><strong>Kurze Antwort:</strong> Willst du die Akkorde eines Songs transponieren, lege zuerst fest, <strong>um wie viele Halbtöne</strong> es gehen soll. Dann verschiebst du <strong>den Grundton jedes Akkords um dieselbe Zahl</strong>. Der Akkordtyp ändert sich nicht: Moll bleibt Moll, ein Septakkord bleibt ein Septakkord. Aus A–E–F#m–D wird zwei Halbtöne tiefer zum Beispiel G–D–Em–C. Zum Schluss spielst du die neuen Akkorde zum Song und prüfst sie mit dem Gehör.</p>
+
+    <p>Dieser Artikel ist für alle, die singen und sich selbst auf der Gitarre oder am Klavier begleiten. Liegt ein Song zu hoch für deine Stimme, reicht es nicht, die Aufnahme zu verschieben. Auch deine Akkorde müssen mitwandern. Wie du die Aufnahme anpasst, steht im Ratgeber <a href="/de/blog/tonart-eines-songs-aendern">Tonart eines Songs ändern</a>; hier geht es darum, wie du die Akkorde selbst transponierst. Zuerst zeigen wir dir den Weg von Hand, danach denselben Ablauf in VoxoMix, unserer eigenen App.</p>
+
+    <img src="/assets/blog/sarkinin-akorlarini-transpoze-etme-kapak.jpg" alt="Akustikgitarre auf einem Ständer in einem warm beleuchteten Zimmer; daneben ein Holztisch mit Kopfhörern und einem Laptop, der zwei Reihen farbiger Blöcke zeigt" width="1600" height="900">
+
+    <div class="toc">
+      <strong>Inhalt</strong>
+      <ul>
+        <li><a href="#s1">Was heißt es, Akkorde zu transponieren?</a></li>
+        <li><a href="#s2">Um wie viele Halbtöne solltest du verschieben?</a></li>
+        <li><a href="#s3">Wie transponierst du Akkorde von Hand?</a></li>
+        <li><a href="#s4">Wie findest du mit dem Kapo einfache Griffe?</a></li>
+        <li><a href="#s5">Wie zeigt VoxoMix die Akkorde in der neuen Tonart?</a></li>
+        <li><a href="#s6">Wie prüfst du die neuen Akkorde?</a></li>
+        <li><a href="#s7">Welcher Tarif enthält was?</a></li>
+        <li><a href="#faq">Häufige Fragen</a></li>
+      </ul>
+    </div>
+
+    <h2 id="s1">Was heißt es, Akkorde zu transponieren?</h2>
+
+    <p>Transponieren heißt, alle Akkorde um denselben Abstand nach oben oder unten zu verschieben. Die Abstände zwischen ihnen bleiben gleich, deshalb erkennst du den Song sofort wieder. Er klingt einfach tiefer oder höher.</p>
+
+    <p>Gemessen wird dieser Abstand in <strong>Halbtönen</strong>. Zwei benachbarte Klaviertasten, schwarze mitgezählt, liegen einen Halbton auseinander, ebenso zwei benachbarte Bünde auf derselben Gitarrensaite. Die zwölf Töne laufen im Kreis:</p>
+
+    <blockquote>C – C# – D – D# – E – F – F# – G – G# – A – A# – B – (wieder C)</blockquote>
+
+    <p><strong>Achtung beim B:</strong> Wir verwenden hier die internationale Schreibweise, genau wie die App. <strong>Das internationale B ist das deutsche H, und A# (Ais) klingt wie das deutsche B.</strong> Bm ist also h-Moll. C# liest du als Cis, F# als Fis.</p>
+
+    <p>Töne mit Kreuz haben auch einen Namen mit b-Vorzeichen. A# und Bb sind dieselbe Taste, ebenso D# und Eb. Das internationale Bb ist wiederum das deutsche B.</p>
+
+    <h2 id="s2">Um wie viele Halbtöne solltest du verschieben?</h2>
+
+    <p>Die Antwort gibt dir die höchste Stelle des Songs. Sing den Refrain. Wird es anstrengend, geh einen Halbton tiefer und versuch dieselbe Stelle noch einmal. Bleib dort, wo es sich locker anfühlt, und sing dann auch die Strophe. Verschwinden dort die tiefen Töne, bist du zu weit nach unten gegangen.</p>
+
+    <p>Auch dein Instrument redet mit. Passen zwei Tonarten gleich gut zu deiner Stimme, nimm die mit den leichteren Akkorden. Auf der Gitarre lassen sich Folgen rund um G, D, C, A und E bequem mit Leersaiten spielen. Am Klavier sind Tonarten mit wenigen schwarzen Tasten für den Einstieg angenehmer.</p>
+
+    <p>Du kennst die Ausgangsakkorde noch nicht? Dann solltest du zuerst die <a href="/de/blog/akkorde-eines-songs-herausfinden">Akkorde des Songs herausfinden</a>. Ein falscher Akkord bleibt auch in der neuen Tonart falsch.</p>
+
+    <img src="/assets/blog/sarkinin-akorlarini-transpoze-etme-1.jpg" alt="Zwei Reihen blauer, gelber, grüner und roter Karten auf einem Holztisch, darunter ein aufgeschlagenes leeres Notizbuch; daneben Bleistift und Kopfhörer" width="1600" height="900" loading="lazy">
+
+    <h2 id="s3">Wie transponierst du Akkorde von Hand?</h2>
+
+    <p>Drei Handgriffe genügen: Grundton finden, zählen, Akkordtyp wieder anhängen. Bei F#m ist F# der Grundton und Moll der Typ. Zählst du zwei Halbtöne abwärts, kommst du von F# über F zu E. Mit dem Typ dahinter ergibt das Em.</p>
+
+    <ol>
+      <li><strong>Schreib die Akkorde der Reihe nach auf.</strong> Unser Beispiel: A – E – F#m – D.</li>
+      <li><strong>Verschiebe jeden Grundton um dieselbe Zahl.</strong> Die Reihe läuft im Kreis: Nach B kommt C, abwärts folgt auf C wieder B.</li>
+      <li><strong>Lass den Typ unverändert.</strong> Die Zusätze m, 7, maj7 und m7 bleiben stehen.</li>
+    </ol>
+
+    <table style="width:100%;border-collapse:collapse;margin:18px 0;font-size:15px">
+      <thead><tr><th style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">Verschiebung</th><th style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">1. Akkord</th><th style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">2. Akkord</th><th style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">3. Akkord</th><th style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">4. Akkord</th></tr></thead>
+      <tbody>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>Original</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">A</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">E</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">F#m</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">D</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>−2</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">G</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">D</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">Em</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">C</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>−3</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">F#</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">C#</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">D#m</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">B</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>−5</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">E</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">B</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">C#m</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">A</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>+2</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">B</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">F#</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">G#m</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">E</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>+5</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">D</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">A</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">Bm</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">G</td></tr>
+      </tbody>
+    </table>
+
+    <p>Bei Akkorden mit Schrägstrich wandern beide Seiten: D/F# wird zwei Halbtöne tiefer zu C/E. Oft wird dabei versehentlich bloß der erste Buchstabe verschoben. Dann landet der Basston an der falschen Stelle.</p>
+
+    <p>Transponierst du dieselbe Folge häufiger, denk in Stufen. In A-Dur entspricht A–E–F#m–D der Folge 1–5–6m–4. Kennst du die Stufen einer Tonart, spielst du dieses Muster dort ohne Abzählen.</p>
+
+    <p>Mehr Theorie findest du in diesen Lexikon-Einträgen: <a href="https://de.wikipedia.org/wiki/Transposition_%28Musik%29" target="_blank" rel="noopener">Transposition</a>, <a href="https://de.wikipedia.org/wiki/Transponierendes_Instrument" target="_blank" rel="noopener">transponierende Instrumente</a> und <a href="https://de.wikipedia.org/wiki/Kapodaster" target="_blank" rel="noopener">Kapodaster</a>.</p>
+
+    <h2 id="s4">Wie findest du mit dem Kapo einfache Griffe?</h2>
+
+    <p>Zähle <strong>vom gewünschten Klang um die Kapo-Zahl rückwärts</strong>, dann hast du den passenden Griff. Der Kapodaster, kurz Kapo, hebt jeden Griff um so viele Halbtöne an, wie die Nummer seines Bundes angibt. Greifst du G mit Kapo im 2. Bund, hörst du A. Deshalb läuft die Rechnung andersherum.</p>
+
+    <table style="width:100%;border-collapse:collapse;margin:18px 0;font-size:15px">
+      <thead><tr><th style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">Klingende Akkorde</th><th style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">Kapo</th><th style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">Griffe, die du spielst</th></tr></thead>
+      <tbody>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>A – E – F#m – D</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">2</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">G – D – Em – C</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>B – F# – G#m – E</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">4</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">G – D – Em – C</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>F# – C# – D#m – B</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">4</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">D – A – Bm – G</td></tr>
+      </tbody>
+    </table>
+
+    <p>Mit dem Kapo geht es immer nach oben, nie nach unten. Soll der Song tiefer klingen, transponiere die Akkorde erst in eine tiefere Tonart. Danach kannst du sie bei Bedarf mit dem Kapo wieder etwas anheben. Griffe und Diagramme erklären wir ausführlich im Artikel <a href="/de/blog/gitarrenakkorde-eines-songs-herausfinden">Gitarrenakkorde eines Songs herausfinden</a>.</p>
+
+    <h2 id="s5">Wie zeigt VoxoMix die Akkorde in der neuen Tonart?</h2>
+
+    <p>VoxoMix verschiebt die Aufnahme und die angezeigten Akkorde gemeinsam und nimmt dir damit das Zählen ab. Der Song wird auf deinem eigenen Computer verarbeitet und auf keinen Server hochgeladen.</p>
+
+    <ol>
+      <li><strong>Füge den Song hinzu.</strong> Die App trennt die Kanäle und ermittelt Akkorde und Tonart.</li>
+      <li><strong>Nutze das Feld Transponieren.</strong> Die Tasten <strong>−</strong> und <strong>+</strong> verschieben um jeweils einen Halbton. Möglich sind bis zu sechs Halbtöne abwärts und sechs aufwärts. Das Feld nennt dir die neue Tonart und die Zahl der Schritte.</li>
+      <li><strong>Schau in den Akkord-Finder.</strong> Akkordnamen, Klaviertasten und Griffbild für Gitarre wechseln in die neue Tonart.</li>
+      <li><strong>Schalte deinen Part stumm.</strong> Drück im Kanal deines Instruments auf <strong>M</strong> und spiel ihn selbst.</li>
+      <li><strong>Geh bei Bedarf zurück.</strong> <strong>Auf ursprüngliche Tonart zurücksetzen</strong> hebt die Verschiebung auf.</li>
+    </ol>
+
+    <p>Diese Grenzen solltest du kennen. Wir haben sie im Dezember 2026 einzeln im Code der App geprüft:</p>
+
+    <ul>
+      <li><strong>Das PDF-Akkordblatt bleibt in der Originaltonart.</strong> Die Verschiebung auf dem Bildschirm wird nicht ins PDF übernommen. Die Akkorde transponierst du mit der Liste der zwölf Töne oben selbst.</li>
+      <li><strong>Es gibt keine Kapo-Einstellung.</strong> Die App zeigt den klingenden Akkord, den Griff mit Kapo rechnest du selbst aus.</li>
+      <li><strong>Das Griffbild ist bei der F-Familie fehlerhaft.</strong> Verlass dich bei F, F7, Fmaj7, Fm und Fm7 nicht auf die Anzeige. Von der tiefen zur hohen Saite sind die richtigen Grundgriffe 1-3-3-2-1-1 für F und 1-3-3-1-1-1 für Fm. Die Korrektur steht noch aus.</li>
+      <li><strong>Bei Septakkorden zeigt das Griffbild den einfachen Dreiklang.</strong> Als Name steht G7 da, der Gitarrengriff ist G.</li>
+      <li><strong>Töne werden mit Kreuz geschrieben.</strong> Du siehst A# statt Bb und D# statt Eb.</li>
+    </ul>
+
+    <img src="/assets/blog/sarkinin-akorlarini-transpoze-etme-2.jpg" alt="Frau mit Kopfhörern singt entspannt und mit geschlossenen Augen in einem hellen Raum; hinter ihr ein Laptop mit blauen und violetten Wellenformen" width="1600" height="900" loading="lazy">
+
+    <h2 id="s6">Wie prüfst du die neuen Akkorde?</h2>
+
+    <p>Starte die Aufnahme in der neuen Tonart und spiel die Akkorde dazu. Reibt sich einer, hör zuerst auf den Bass: Liegt er auf einem anderen Ton, stimmt wahrscheinlich der Grundton nicht. Passt der Bass, aber die Klangfarbe nicht, hast du vielleicht Dur und Moll verwechselt.</p>
+
+    <p>Die automatische Akkorderkennung ist ein guter Anfang, aber nicht das letzte Wort. Bei dichten Arrangements und schnellen Wechseln kann sie danebenliegen. Bist du unsicher, kannst du die Stelle <a href="/de/blog/song-verlangsamen-ohne-tonhoehe">verlangsamen, ohne die Tonhöhe zu ändern</a>, und noch einmal hinhören. Hakt ein Wechsel, nimm die zwei betroffenen Takte <a href="/de/blog/songabschnitt-in-der-schleife-ueben">in die Schleife</a>.</p>
+
+    <p>Ein Übungsplan für fünfzehn Minuten:</p>
+
+    <ul>
+      <li><strong>5 Minuten:</strong> Refrain singen, bequeme Tonart finden, Verschiebung notieren.</li>
+      <li><strong>5 Minuten:</strong> Die vier Akkorde von Hand transponieren, dann mit der Anzeige vergleichen.</li>
+      <li><strong>5 Minuten:</strong> Den Kanal deines Instruments stummschalten, mit den neuen Akkorden spielen und singen.</li>
+    </ul>
+
+    <h2 id="s7">Welcher Tarif enthält was?</h2>
+
+    <p>Die Akkorde in der Klavieransicht siehst du schon im kostenlosen Tarif. Das Transponieren gibt es ab Basic, das Griffbild für Gitarre ab Student.</p>
+
+    <table style="width:100%;border-collapse:collapse;margin:18px 0;font-size:15px">
+      <thead><tr><th style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">Tarif</th><th style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">Was beim Transponieren von Akkorden zählt</th></tr></thead>
+      <tbody>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>Free</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">2 Songs pro Monat, höchstens 4 Minuten, 4 Kanäle, Klavierakkorde. Kein Transponieren; du verschiebst die Akkorde mit der Tonliste von Hand.</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>Basic</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">10 Songs pro Monat, höchstens 5 Minuten, 6 Kanäle; Transponieren und Klavierakkorde in der neuen Tonart.</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>Student</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">50 Songs pro Monat, höchstens 7 Minuten; Griffbild für Gitarre, Stimmgerät und PDF-Akkordblatt.</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>Producer</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">Unbegrenzte Anzahl und Länge der Songs; alles aus Student, dazu verlustfreier WAV-Export und MIDI-Export.</td></tr>
+      </tbody>
+    </table>
+
+    <p>Aktuelle Preise und Testbedingungen findest du im <a href="/de/#plans">Bereich Tarife</a>. Für die Testphase brauchst du eine Karte, danach geht sie automatisch in den kostenpflichtigen Tarif über. Lies die Kündigungsbedingungen, bevor du bestätigst.</p>
+
+    <h2 id="faq">Häufige Fragen</h2>
+
+    <h3>Wird ein Mollakkord beim Transponieren zu Dur?</h3>
+    <p>Nein. Alle Töne des Akkords wandern gleich weit: Der Grundton ändert sich, der Akkordtyp bleibt gleich. Zwei Halbtöne tiefer wird aus F#m ein Em und aus A7 ein G7.</p>
+    <h3>In welchen Bund kommt der Kapo?</h3>
+    <p>Zähle von der gewünschten Tonart zurück bis zur Tonart der Griffe, die dir liegen. Soll es in A klingen, während du G-Griffe spielst, beträgt der Abstand zwei Halbtöne. Der Kapo kommt also in den 2. Bund.</p>
+    <h3>Ist es dasselbe, die Tonart einer Aufnahme zu ändern und Akkorde zu transponieren?</h3>
+    <p>Es sind zwei Seiten derselben Verschiebung. Das eine bewegt den Klang der Aufnahme, das andere die Akkorde, die du spielst. Willst du zur Aufnahme spielen, verschiebe beides um dieselbe Zahl.</p>
+    <h3>Wie transponiere ich Akkorde für Saxofon oder Klarinette?</h3>
+    <p>Für B-Klarinette, B-Trompete und Tenorsaxofon schreibst du die klingenden Akkorde zwei Halbtöne höher. Für das Es-Altsaxofon zählst du drei Halbtöne abwärts. So passen die notierten Akkordnamen zu den Noten des Instruments. Das B im Instrumentennamen ist das deutsche B, international Bb.</p>
+    <h3>Kann ich in VoxoMix mit dem kostenlosen Tarif transponieren?</h3>
+    <p>Nein, das Transponieren gibt es ab dem Tarif Basic. Im kostenlosen Tarif siehst du die Klavierakkorde des Songs und verschiebst sie mit der Tonliste aus diesem Artikel von Hand.</p>
+    <h3>Wird mein Song auf einen Server hochgeladen?</h3>
+    <p>Nein. Kanaltrennung und Akkorderkennung laufen auf deinem Mac (Apple Silicon) oder deinem Computer mit Windows 10/11. Für die erste Anmeldung und die Lizenzprüfung brauchst du Internet. Außerdem wird das Modell für die Songtext-Transkription bei der ersten Nutzung einmalig heruntergeladen.</p>
+
+    <h2>Fazit</h2>
+
+<p>Akkorde transponieren ist Zählen, kein Auswendiglernen: <strong>Halbtöne festlegen</strong>, <strong>jeden Grundton um dieselbe Zahl verschieben</strong>, <strong>den Typ beibehalten</strong>, <strong>mit dem Gehör prüfen</strong>. Auf der Gitarre macht der Kapo aus den transponierten Akkorden einfachere Griffe.</p>
+
+    <p>Such dir heute einen Song aus, der dir zu hoch liegt, und transponiere erst einmal den Refrain. Schon zwei Halbtöne können verändern, wie er sich singen lässt.</p>
+
+    <div class="cta-box">
+      <p>Lade VoxoMix herunter: Im kostenlosen Tarif siehst du die Akkorde deines Songs auf deinem eigenen Computer, ab Basic bringst du sie in eine neue Tonart.</p>
+      <a href="/de/#download" class="btn-primary">Kostenlos herunterladen</a>
+    </div>
+
+  </article>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-logo" style="font-size:18px;">
+    <img class="brand-mark brand-light" src="/assets/logo-yatay.svg" alt="VoxoMix" width="111" height="26">
+    <img class="brand-mark brand-dark" src="/assets/logo-yatay-koyu.svg" alt="VoxoMix" width="111" height="26">
+  </div>
+        <p>KI-gestützte Spurtrennungs-App für Musiker.</p>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.product">Produkt</h4>
+        <a href="/de/#features" data-i18n="nav.features">Funktionen</a>
+        <a href="/de/#plans" data-i18n="footer.pricing">Preise</a>
+        <a href="/de/blog">Blog</a>
+        <a href="/de/hakkimizda" data-i18n="nav.about">Über uns</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.legal">Rechtliches</h4>
+        <a href="/de/kullanim-sartlari">Nutzungsbedingungen</a>
+        <a href="/de/gizlilik">Datenschutzerklärung</a>
+        <a href="/de/teslimat-iade">Lieferung &amp; Rückgabe</a>
+        <a href="/de/mesafeli-satis">Fernabsatzvertrag</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p data-i18n="footer.copyright">© 2026 VoxoMix. Alle Rechte vorbehalten.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/i18n.js?v=20"></script>
+</body>
+</html>

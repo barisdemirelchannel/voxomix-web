@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <script>/*tema*/(function(){var r=document.documentElement,D="dark",K="voxomix_theme";function paint(d){var m=document.querySelector('meta[name="theme-color"]');if(m)m.content=d?"#08080a":"#faf8f4";}try{if(localStorage.getItem(K)===D){r.setAttribute("data-theme",D);}}catch(e){}paint(r.getAttribute("data-theme")===D);document.addEventListener("click",function(e){var b=e.target&&e.target.closest?e.target.closest("#theme-toggle"):null;if(!b)return;var dark=r.getAttribute("data-theme")===D;if(dark){r.removeAttribute("data-theme");}else{r.setAttribute("data-theme",D);}try{localStorage.setItem(K,dark?"light":D);}catch(x){}paint(!dark);});})();</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trasportare accordi nella tua tonalità: guida — VoxoMix</title>
+  <meta name="description" content="Trasportare accordi nella tua tonalità: conta i semitoni, sposta ogni fondamentale, calcola il capotasto e verifica a orecchio. Con tabelle di esempio pronte.">
+  <meta name="keywords" content="trasportare accordi, trasportare gli accordi di una canzone, trasporto accordi, cambiare tonalità accordi, calcolo capotasto, tabella trasporto accordi">
+  <link rel="canonical" href="https://voxomix.com/it/blog/trasportare-gli-accordi-di-una-canzone">
+  <link rel="alternate" hreflang="tr" href="https://voxomix.com/blog/sarkinin-akorlarini-transpoze-etme">
+  <link rel="alternate" hreflang="en" href="https://voxomix.com/en/blog/how-to-transpose-the-chords-of-a-song">
+  <link rel="alternate" hreflang="es" href="https://voxomix.com/es/blog/como-transportar-los-acordes-de-una-cancion">
+  <link rel="alternate" hreflang="fr" href="https://voxomix.com/fr/blog/transposer-les-accords-dune-chanson">
+  <link rel="alternate" hreflang="de" href="https://voxomix.com/de/blog/akkorde-eines-songs-transponieren">
+  <link rel="alternate" hreflang="it" href="https://voxomix.com/it/blog/trasportare-gli-accordi-di-una-canzone">
+  <link rel="alternate" hreflang="x-default" href="https://voxomix.com/blog/sarkinin-akorlarini-transpoze-etme">
+  <meta name="theme-color" content="#faf8f4">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="VoxoMix">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:url" content="https://voxomix.com/it/blog/trasportare-gli-accordi-di-una-canzone">
+  <meta property="og:title" content="Come trasportare gli accordi di una canzone nella tua tonalità?">
+  <meta property="og:description" content="Conta i semitoni, sposta ogni accordo della stessa distanza, calcola il capotasto. Il modo semplice per trasportare gli accordi di una canzone nella tua tonalità.">
+  <meta property="og:image" content="https://voxomix.com/assets/blog/sarkinin-akorlarini-transpoze-etme-og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="article:published_time" content="2026-12-03">
+  <meta property="article:modified_time" content="2026-12-03">
+  <meta property="article:author" content="VoxoMix">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Come trasportare gli accordi di una canzone nella tua tonalità?">
+  <meta name="twitter:description" content="Conta i semitoni, sposta ogni accordo della stessa distanza, calcola il capotasto. Il modo semplice per trasportare gli accordi di una canzone nella tua tonalità.">
+  <meta name="twitter:image" content="https://voxomix.com/assets/blog/sarkinin-akorlarini-transpoze-etme-og.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "Come trasportare gli accordi di una canzone nella tua tonalità?",
+        "description": "Trasportare accordi nella tua tonalità: conta i semitoni, sposta ogni fondamentale, calcola il capotasto e verifica a orecchio. Con tabelle di esempio pronte.",
+        "image": "https://voxomix.com/assets/blog/sarkinin-akorlarini-transpoze-etme-og.png",
+        "datePublished": "2026-12-03",
+        "dateModified": "2026-12-03",
+        "inLanguage": "it",
+        "author": {
+          "@type": "Organization",
+          "name": "VoxoMix",
+          "url": "https://voxomix.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "VoxoMix",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://voxomix.com/icon-512.png"
+          }
+        },
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://voxomix.com/it/blog/trasportare-gli-accordi-di-una-canzone"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://voxomix.com/it/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://voxomix.com/it/blog"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Trasportare accordi",
+            "item": "https://voxomix.com/it/blog/trasportare-gli-accordi-di-una-canzone"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Trasportando gli accordi, un minore diventa maggiore?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Tutte le note dell'accordo si spostano della stessa distanza: cambia la fondamentale, il tipo resta uguale. Due semitoni sotto, F#m diventa Em e A7 diventa G7."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "A quale tasto si mette il capotasto?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Parti dalla tonalità che vuoi sentire e conta all'indietro fino a quella delle posizioni che suoni comodamente. Se vuoi sentire la tonalità di A usando le posizioni di G, la differenza è di due semitoni: il capotasto va al secondo tasto."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Cambiare la tonalità della registrazione e trasportare gli accordi sono la stessa cosa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sono due facce dello stesso spostamento. Cambiare la tonalità della registrazione sposta il suono, trasportare gli accordi sposta le posizioni che suoni. Se suoni insieme alla registrazione, devi spostare entrambi dello stesso numero di semitoni."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Come trasporto gli accordi per sassofono o clarinetto?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Per clarinetto in si bemolle, tromba in si bemolle e sax tenore scrivi gli accordi due semitoni sopra quelli che si sentono. Per il sax contralto in mi bemolle conta tre semitoni verso il basso. Così i nomi degli accordi scritti corrispondono alla notazione dello strumento."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Posso cambiare tonalità con il piano gratuito di VoxoMix?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No, il cambio di tonalità è disponibile dal piano Basic in su. Con il piano gratuito vedi gli accordi per pianoforte della canzone e li trasporti a mano con l'elenco delle note di questo articolo."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "La mia canzone viene caricata su un server?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. La separazione e il riconoscimento degli accordi avvengono sul tuo computer Mac (Apple Silicon) o Windows 10/11. Internet serve per il primo accesso e per la verifica della licenza; inoltre, la prima volta che usi la trascrizione del testo, il modello viene scaricato una volta."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/style.css">
+  <style>
+    .breadcrumb { max-width: 820px; margin: 0 auto; padding: 20px 32px 0; font-size: 13px; color: var(--muted); }
+    .breadcrumb a { color: var(--muted); }
+    .breadcrumb a:hover { color: var(--text); }
+    .legal-content h3 { font-size: 16px; margin: 22px 0 8px; color: var(--text); font-weight: 700; }
+    .legal-content img { width: 100%; height: auto; border: 1px solid var(--border); border-radius: 12px; margin: 22px 0 6px; display: block; }
+    .legal-content blockquote {
+      margin: 20px 0; padding: 14px 18px; border-left: 3px solid var(--accent);
+      background: var(--surface2); border-radius: 0 10px 10px 0; color: var(--muted); font-size: 15px; line-height: 1.7;
+    }
+    .legal-content strong { color: var(--text); }
+    .post-meta { color: var(--muted); font-size: 13px; margin-bottom: 6px; }
+    .toc { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 20px 24px; margin: 24px 0 28px; }
+    .toc strong { display: block; color: var(--text); margin-bottom: 10px; font-size: 15px; }
+    .toc ul { list-style: none; padding-left: 0; margin: 0; columns: 2; column-gap: 28px; }
+    .toc li { margin-bottom: 8px; break-inside: avoid; }
+    .toc a { color: var(--muted); font-size: 14px; }
+    .toc a:hover { color: var(--accent); }
+    .cta-box {
+      margin: 34px 0 8px; padding: 24px 26px; text-align: center;
+      background: linear-gradient(135deg, rgba(108,92,231,0.15), rgba(0,184,148,0.10));
+      border: 1px solid var(--border); border-radius: 16px;
+    }
+    .cta-box p { color: var(--text) !important; font-size: 16px; margin-bottom: 14px; }
+    .cta-box .btn-primary { display: inline-block; }
+    @media (max-width: 640px) { .toc ul { columns: 1; } .breadcrumb { padding: 16px 20px 0; } }
+  </style>
+  <script defer src="/assets/analytics.js?v=4"></script>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+</head>
+<body>
+
+<nav>
+  <a href="/it/" class="nav-logo">
+    <img class="brand-mark brand-light" src="/assets/logo-yatay.svg" alt="VoxoMix" width="111" height="26">
+    <img class="brand-mark brand-dark" src="/assets/logo-yatay-koyu.svg" alt="VoxoMix" width="111" height="26">
+  </a>
+  <div class="nav-links">
+    <a href="/it/#features" data-i18n="nav.features">Funzioni</a>
+    <a href="/it/#plans" data-i18n="nav.plans">Piani</a>
+    <a href="/it/blog">Blog</a>
+    <a href="/it/hakkimizda" data-i18n="nav.about">Chi siamo</a>
+  </div>
+  <a href="https://voxomix.com/blog/sarkinin-akorlarini-transpoze-etme" class="nav-lang" hreflang="tr" onclick="try{localStorage.setItem('voxomix_site_lang','tr')}catch(e){}">TR</a>
+  <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Tema" data-i18n-aria="nav.theme">
+    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+  <a href="/it/#download" class="nav-cta" data-i18n="nav.cta">Prova Producer gratis 7 giorni</a>
+</nav>
+
+<div class="breadcrumb" aria-label="Breadcrumb">
+  <a href="/it/">Home</a> › <a href="/it/blog">Blog</a> › <span>Trasportare accordi</span>
+</div>
+
+<div class="page-header">
+  <h1>Come trasportare gli accordi di una canzone nella tua tonalità?</h1>
+  <p>Dal conteggio dei semitoni al calcolo del capotasto, il modo semplice per spostare gli accordi con tabelle di esempio</p>
+</div>
+
+<div class="section" style="padding-top:0">
+  <article class="legal-content">
+    <div class="post-meta">Pubblicato il 3 dicembre 2026 · Lettura: ~7 min</div>
+
+<p><strong>In breve:</strong> per trasportare gli accordi di una canzone, stabilisci prima <strong>di quanti semitoni</strong> spostarti, poi muovi <strong>la fondamentale di ogni accordo della stessa distanza</strong>. Il tipo di accordo non cambia: un minore resta minore, una settima resta settima. Per esempio, la sequenza A–E–F#m–D, due semitoni sotto, diventa G–D–Em–C. Alla fine suona i nuovi accordi insieme al brano e verificali a orecchio.</p>
+
+    <p>Questa guida è per chi canta accompagnandosi con la chitarra o il pianoforte. Se una canzone è troppo alta per la tua voce, spostare la registrazione non basta: anche gli accordi che suoni devono seguirla. Del cambio di tono della registrazione parliamo nella guida su come <a href="/it/blog/cambiare-la-tonalita-di-una-canzone">cambiare la tonalità di una canzone</a>; qui ci concentriamo su come trasportare accordi. Vediamo prima il metodo manuale, poi lo stesso lavoro in VoxoMix, la nostra applicazione.</p>
+
+    <img src="/assets/blog/sarkinin-akorlarini-transpoze-etme-kapak.jpg" alt="Chitarra acustica su un supporto da terra in una stanza dalla luce calda; accanto, su un tavolo di legno, cuffie e un portatile con due file di blocchi colorati sullo schermo" width="1600" height="900">
+
+    <div class="toc">
+      <strong>Indice</strong>
+      <ul>
+        <li><a href="#s1">Cosa significa trasportare gli accordi?</a></li>
+        <li><a href="#s2">Di quanti semitoni devi spostarti?</a></li>
+        <li><a href="#s3">Come si trasportano gli accordi a mano?</a></li>
+        <li><a href="#s4">Come trovare posizioni facili con il capotasto?</a></li>
+        <li><a href="#s5">Come appaiono gli accordi nella nuova tonalità in VoxoMix?</a></li>
+        <li><a href="#s6">Come verifichi i nuovi accordi?</a></li>
+        <li><a href="#s7">Cosa include ogni piano?</a></li>
+        <li><a href="#faq">Domande frequenti</a></li>
+      </ul>
+    </div>
+
+    <h2 id="s1">Cosa significa trasportare gli accordi?</h2>
+
+    <p>Trasportare significa spostare tutti gli accordi della stessa distanza, verso l'alto o verso il basso. I rapporti tra un accordo e l'altro restano uguali, quindi la canzone rimane riconoscibile. Suona soltanto più grave o più acuta.</p>
+
+    <p>La distanza si misura in <strong>semitoni</strong>. Due tasti vicini del pianoforte, contando anche quelli neri, distano un semitono; lo stesso vale per due tasti vicini sulla stessa corda della chitarra. Le dodici note si ripetono in quest'ordine:</p>
+
+    <blockquote>C – C# – D – D# – E – F – F# – G – G# – A – A# – B – (di nuovo C)</blockquote>
+
+    <p>Se usi i nomi italiani delle note: C do, D re, E mi, F fa, G sol, A la, B si. Le note con il diesis hanno anche un nome con il bemolle. A# e Bb sono lo stesso tasto, e così D# ed Eb.</p>
+
+    <h2 id="s2">Di quanti semitoni devi spostarti?</h2>
+
+    <p>La risposta è nella frase più acuta della canzone. Canta il ritornello; se fai fatica, scendi di un semitono e riprova lo stesso punto. Fermati quando la voce è comoda, poi canta anche la strofa. Se le note gravi della strofa spariscono, hai abbassato troppo.</p>
+
+    <p>Anche lo strumento ha voce in capitolo. Se due tonalità ti vanno bene allo stesso modo, scegli quella con gli accordi più facili. Sulla chitarra, le sequenze intorno a G, D, C, A ed E si suonano comodamente con le corde a vuoto. Al pianoforte, le tonalità con pochi tasti neri stancano meno chi è alle prime armi.</p>
+
+    <p>Se non conosci il punto di partenza, impara prima a <a href="/it/blog/trovare-gli-accordi-di-una-canzone">trovare gli accordi di una canzone</a>. Un accordo sbagliato, una volta trasportato, resta sbagliato anche nella nuova tonalità.</p>
+
+    <img src="/assets/blog/sarkinin-akorlarini-transpoze-etme-1.jpg" alt="Cartoncini blu, gialli, verdi e rossi disposti in due file su un tavolo di legno, sotto di loro un quaderno aperto con pagine bianche; accanto una matita e un paio di cuffie" width="1600" height="900" loading="lazy">
+
+    <h2 id="s3">Come si trasportano gli accordi a mano?</h2>
+
+    <p>Bastano tre passaggi: trova la fondamentale, conta, rimetti il tipo. In F#m la fondamentale è F# e il tipo è minore. Scendendo di due semitoni incontri F#, F, E; rimetti il tipo e ottieni Em.</p>
+
+    <ol>
+      <li><strong>Scrivi gli accordi in ordine.</strong> Il nostro esempio: A – E – F#m – D.</li>
+      <li><strong>Sposta ogni fondamentale dello stesso numero di semitoni.</strong> L'elenco è circolare: dopo B viene C e, scendendo, dopo C viene B.</li>
+      <li><strong>Conserva il tipo così com'è.</strong> Le sigle m, 7, maj7 e m7 non cambiano.</li>
+    </ol>
+
+    <table style="width:100%;border-collapse:collapse;margin:18px 0;font-size:15px">
+      <thead><tr><th style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">Spostamento</th><th style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">1º accordo</th><th style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">2º accordo</th><th style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">3º accordo</th><th style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">4º accordo</th></tr></thead>
+      <tbody>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>Originale</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">A</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">E</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">F#m</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">D</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>−2</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">G</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">D</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">Em</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">C</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>−3</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">F#</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">C#</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">D#m</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">B</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>−5</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">E</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">B</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">C#m</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">A</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>+2</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">B</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">F#</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">G#m</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">E</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>+5</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">D</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">A</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">Bm</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">G</td></tr>
+      </tbody>
+    </table>
+
+    <p>Negli accordi con la barra si spostano entrambe le parti: D/F#, due semitoni sotto, diventa C/E. Trasportare soltanto la prima lettera è un errore frequente e lascia la nota di basso nel posto sbagliato.</p>
+
+    <p>Se trasporti spesso la stessa sequenza, pensa agli accordi come gradi numerati. Nella tonalità di A, A–E–F#m–D corrisponde a 1–5–6m–4. Quando conosci i gradi di una tonalità, suoni lo schema lì senza contare.</p>
+
+    <p>Per approfondire la teoria, queste voci di enciclopedia sono utili: <a href="https://it.wikipedia.org/wiki/Trasposizione_%28musica%29" target="_blank" rel="noopener">trasposizione</a>, <a href="https://it.wikipedia.org/wiki/Strumento_traspositore" target="_blank" rel="noopener">strumenti traspositori</a> e <a href="https://it.wikipedia.org/wiki/Capotasto_mobile" target="_blank" rel="noopener">capotasto</a>.</p>
+
+    <h2 id="s4">Come trovare posizioni facili con il capotasto?</h2>
+
+    <p>Il capotasto mobile, qui chiamato solo capotasto, alza il suono della posizione che premi: ogni tasto vale un semitono. Se suoni la posizione di G con il capotasto al 2, senti A. Il calcolo quindi va al contrario: <strong>parti dall'accordo che vuoi sentire e conta all'indietro quanto il numero del capotasto</strong>. Così trovi la posizione da premere.</p>
+
+    <table style="width:100%;border-collapse:collapse;margin:18px 0;font-size:15px">
+      <thead><tr><th style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">Accordi che si sentono</th><th style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">Capotasto</th><th style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">Posizioni che premi</th></tr></thead>
+      <tbody>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>A – E – F#m – D</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">2</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">G – D – Em – C</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>B – F# – G#m – E</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">4</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">G – D – Em – C</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>F# – C# – D#m – B</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">4</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">D – A – Bm – G</td></tr>
+      </tbody>
+    </table>
+
+    <p>Il capotasto porta soltanto verso l'alto. Se vuoi abbassare la canzone, trasporta prima gli accordi in una tonalità più grave, poi risali un po' con il capotasto se serve. Posizioni e diagrammi sono spiegati nel dettaglio nell'articolo su come <a href="/it/blog/trovare-gli-accordi-per-chitarra-di-una-canzone">trovare gli accordi per chitarra di una canzone</a>.</p>
+
+    <h2 id="s5">Come appaiono gli accordi nella nuova tonalità in VoxoMix?</h2>
+
+    <p>VoxoMix sposta insieme la registrazione e gli accordi sullo schermo, quindi conta al posto tuo. Il brano viene elaborato sul tuo computer e non viene caricato su nessun server.</p>
+
+    <ol>
+      <li><strong>Aggiungi la canzone.</strong> L'applicazione separa le tracce e ricava accordi e tonalità.</li>
+      <li><strong>Usa il pannello Trasposizione.</strong> I pulsanti <strong>−</strong> e <strong>+</strong> spostano di un semitono alla volta; il limite è di sei semitoni verso il basso e sei verso l'alto. Il pannello mostra il nome della nuova tonalità e di quanti passi ti sei spostato.</li>
+      <li><strong>Guarda Cerca accordi.</strong> Nomi degli accordi, tasti del pianoforte e diagramma per chitarra passano alla nuova tonalità.</li>
+      <li><strong>Silenzia la tua parte.</strong> Premi il pulsante <strong>M</strong> sulla traccia del tuo strumento e suona tu al suo posto.</li>
+      <li><strong>Torna indietro se serve.</strong> Il pulsante <strong>Ripristina la tonalità originale</strong> azzera lo spostamento.</li>
+    </ol>
+
+    <p>Ci sono anche dei limiti da conoscere. Li abbiamo verificati uno per uno nel codice dell'app a dicembre 2026:</p>
+
+    <ul>
+      <li><strong>Il foglio accordi in PDF è nella tonalità originale.</strong> Lo spostamento sullo schermo non passa al PDF; trasporta tu gli accordi con l'elenco delle dodici note.</li>
+      <li><strong>Non c'è un'impostazione per il capotasto.</strong> L'applicazione mostra l'accordo che si sente; la posizione con il capotasto la calcoli tu.</li>
+      <li><strong>Il diagramma per chitarra è errato nella famiglia di F.</strong> Non fidarti della posizione mostrata per F, F7, Fmaj7, Fm e Fm7. Dalla corda più grave alla più acuta, le posizioni di base corrette sono 1-3-3-2-1-1 per F e 1-3-3-1-1-1 per Fm. La correzione deve ancora arrivare.</li>
+      <li><strong>Per gli accordi di settima il diagramma dà la triade di base.</strong> Il nome indica G7, la posizione per chitarra è quella di G.</li>
+      <li><strong>Le note sono scritte con il diesis.</strong> Vedi A# al posto di Bb e D# al posto di Eb.</li>
+    </ul>
+
+    <img src="/assets/blog/sarkinin-akorlarini-transpoze-etme-2.jpg" alt="Donna con le cuffie e gli occhi chiusi che canta rilassata in una stanza luminosa; sullo sfondo un portatile con onde sonore blu e viola sullo schermo" width="1600" height="900" loading="lazy">
+
+    <h2 id="s6">Come verifichi i nuovi accordi?</h2>
+
+    <p>Fai partire la registrazione nella nuova tonalità e suonaci sopra gli accordi. Se uno non si adatta, ascolta prima la nota di basso: se il basso è su un'altra nota, la fondamentale potrebbe essere sbagliata. Se il basso torna ma il colore no, potresti aver confuso maggiore e minore.</p>
+
+    <p>Il riconoscimento automatico degli accordi è un buon punto di partenza, non l'ultima parola. Può sbagliare negli arrangiamenti densi e nei cambi veloci. Dove hai dubbi, prova a <a href="/it/blog/rallentare-una-canzone-senza-cambiare-tono">rallentare la canzone senza cambiare tono</a> e riascolta. Se un passaggio ti blocca, puoi <a href="/it/blog/ripetere-una-parte-di-una-canzone-in-loop">ripetere in loop</a> le due battute interessate.</p>
+
+    <p>Ecco un piano di prova da quindici minuti:</p>
+
+    <ul>
+      <li><strong>5 minuti:</strong> canta il ritornello, trova la tonalità comoda, annota il numero di semitoni.</li>
+      <li><strong>5 minuti:</strong> trasporta i quattro accordi a mano, poi confrontali con quelli sullo schermo.</li>
+      <li><strong>5 minuti:</strong> silenzia la traccia del tuo strumento, suona e canta con i nuovi accordi.</li>
+    </ul>
+
+    <h2 id="s7">Cosa include ogni piano?</h2>
+
+    <p>Gli accordi nella vista pianoforte sono visibili anche nel piano gratuito. Il cambio di tonalità si sblocca con Basic, il diagramma per chitarra con Student.</p>
+
+    <table style="width:100%;border-collapse:collapse;margin:18px 0;font-size:15px">
+      <thead><tr><th style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">Piano</th><th style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">Cosa conta per trasportare gli accordi</th></tr></thead>
+      <tbody>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>Free</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">2 brani al mese, fino a 4 minuti, 4 tracce, accordi per pianoforte. Nessun cambio di tonalità; trasporti gli accordi a mano con l'elenco delle note.</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>Basic</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">10 brani al mese, fino a 5 minuti, 6 tracce; cambio di tonalità e accordi per pianoforte nella nuova tonalità.</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>Student</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">50 brani al mese, fino a 7 minuti; diagramma per chitarra, accordatore e foglio accordi in PDF.</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>Producer</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">Brani e durata illimitati; tutto ciò che offre Student, più esportazione WAV senza perdita e MIDI.</td></tr>
+      </tbody>
+    </table>
+
+    <p>Prezzi aggiornati e condizioni della prova si trovano nella <a href="/it/#plans">sezione dei piani</a>. La prova richiede una carta e alla scadenza passa automaticamente al piano a pagamento; leggi le condizioni di disdetta prima di confermare.</p>
+
+    <h2 id="faq">Domande frequenti</h2>
+
+    <h3>Trasportando gli accordi, un minore diventa maggiore?</h3>
+    <p>No. Tutte le note dell&#x27;accordo si spostano della stessa distanza: cambia la fondamentale, il tipo resta uguale. Due semitoni sotto, F#m diventa Em e A7 diventa G7.</p>
+    <h3>A quale tasto si mette il capotasto?</h3>
+    <p>Parti dalla tonalità che vuoi sentire e conta all&#x27;indietro fino a quella delle posizioni che suoni comodamente. Se vuoi sentire la tonalità di A usando le posizioni di G, la differenza è di due semitoni: il capotasto va al secondo tasto.</p>
+    <h3>Cambiare la tonalità della registrazione e trasportare gli accordi sono la stessa cosa?</h3>
+    <p>Sono due facce dello stesso spostamento. Cambiare la tonalità della registrazione sposta il suono, trasportare gli accordi sposta le posizioni che suoni. Se suoni insieme alla registrazione, devi spostare entrambi dello stesso numero di semitoni.</p>
+    <h3>Come trasporto gli accordi per sassofono o clarinetto?</h3>
+    <p>Per clarinetto in si bemolle, tromba in si bemolle e sax tenore scrivi gli accordi due semitoni sopra quelli che si sentono. Per il sax contralto in mi bemolle conta tre semitoni verso il basso. Così i nomi degli accordi scritti corrispondono alla notazione dello strumento.</p>
+    <h3>Posso cambiare tonalità con il piano gratuito di VoxoMix?</h3>
+    <p>No, il cambio di tonalità è disponibile dal piano Basic in su. Con il piano gratuito vedi gli accordi per pianoforte della canzone e li trasporti a mano con l&#x27;elenco delle note di questo articolo.</p>
+    <h3>La mia canzone viene caricata su un server?</h3>
+    <p>No. La separazione e il riconoscimento degli accordi avvengono sul tuo computer Mac (Apple Silicon) o Windows 10/11. Internet serve per il primo accesso e per la verifica della licenza; inoltre, la prima volta che usi la trascrizione del testo, il modello viene scaricato una volta.</p>
+
+    <h2>Conclusione</h2>
+
+<p>Trasportare accordi non è questione di memoria, ma di conteggio: <strong>stabilisci quanti semitoni servono</strong>, <strong>sposta ogni fondamentale dello stesso numero di semitoni</strong>, <strong>conserva il tipo</strong>, <strong>verifica a orecchio</strong>. Sulla chitarra, il capotasto trasforma gli accordi trasportati in posizioni facili.</p>
+
+    <p>Oggi scegli una canzone troppo alta per la tua voce e trasporta gli accordi del solo ritornello. Anche due semitoni possono cambiare il tuo modo di cantare.</p>
+
+    <div class="cta-box">
+      <p>Scarica VoxoMix: vedi gli accordi della canzone sul tuo computer con il piano gratuito e trasportali nella nuova tonalità da Basic in su.</p>
+      <a href="/it/#download" class="btn-primary">Scarica gratis</a>
+    </div>
+
+  </article>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-logo" style="font-size:18px;">
+    <img class="brand-mark brand-light" src="/assets/logo-yatay.svg" alt="VoxoMix" width="111" height="26">
+    <img class="brand-mark brand-dark" src="/assets/logo-yatay-koyu.svg" alt="VoxoMix" width="111" height="26">
+  </div>
+        <p>App di separazione delle tracce basata sull'AI per musicisti.</p>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.product">Prodotto</h4>
+        <a href="/it/#features" data-i18n="nav.features">Funzioni</a>
+        <a href="/it/#plans" data-i18n="footer.pricing">Prezzi</a>
+        <a href="/it/blog">Blog</a>
+        <a href="/it/hakkimizda" data-i18n="nav.about">Chi siamo</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.legal">Note legali</h4>
+        <a href="/it/kullanim-sartlari">Condizioni d'uso</a>
+        <a href="/it/gizlilik">Informativa sulla privacy</a>
+        <a href="/it/teslimat-iade">Consegna e resi</a>
+        <a href="/it/mesafeli-satis">Contratto di vendita a distanza</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p data-i18n="footer.copyright">© 2026 VoxoMix. Tutti i diritti riservati.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/i18n.js?v=20"></script>
+</body>
+</html>

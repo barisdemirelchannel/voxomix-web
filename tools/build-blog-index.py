@@ -12,6 +12,9 @@ LOCALE = {'es': 'es_ES', 'fr': 'fr_FR', 'de': 'de_DE', 'it': 'it_IT'}
 
 # Kart sırası = EN index sırası. (topic, slug-per-lang, category-key, read, date-per-lang)
 POSTS = [
+    {'key': 'sarkinin_akorlarini_tran', 'read': 7,
+     'slug': {'es': 'como-transportar-los-acordes-de-una-cancion', 'fr': 'transposer-les-accords-dune-chanson', 'de': 'akkorde-eines-songs-transponieren', 'it': 'trasportare-gli-accordi-di-una-canzone'},
+     'date': {'es': '3 de diciembre de 2026', 'fr': '3 décembre 2026', 'de': '3. Dezember 2026', 'it': '3 dicembre 2026'}},
     {'key': 'sarkinin_uzerine_ses_kay', 'read': 6,
      'slug': {'es': 'como-grabar-tu-voz-sobre-una-cancion', 'fr': 'senregistrer-sur-une-chanson', 'de': 'eigene-stimme-ueber-einen-song-aufnehmen', 'it': 'registrare-la-voce-su-una-canzone'},
      'date': {'es': '26 de noviembre de 2026', 'fr': '26 novembre 2026', 'de': '26. November 2026', 'it': '26 novembre 2026'}},
@@ -67,6 +70,7 @@ POSTS = [
 
 # category-key -> per-lang label
 CAT = {
+    'sarkinin_akorlarini_tran': {'es': 'Guía', 'fr': 'Guide', 'de': 'Guide', 'it': 'Guida'},
     'sarkinin_uzerine_ses_kay': {'es': 'Guía', 'fr': 'Guide', 'de': 'Guide', 'it': 'Guida'},
     'sarkinin_gitar_akorlarin': {'es': 'Guía', 'fr': 'Guide', 'de': 'Guide', 'it': 'Guida'},
     'kanal_ayirma_programi_na': {'es': 'Guía', 'fr': 'Guide', 'de': 'Guide', 'it': 'Guida'},

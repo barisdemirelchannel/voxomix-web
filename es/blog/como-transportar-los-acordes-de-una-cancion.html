@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <script>/*tema*/(function(){var r=document.documentElement,D="dark",K="voxomix_theme";function paint(d){var m=document.querySelector('meta[name="theme-color"]');if(m)m.content=d?"#08080a":"#faf8f4";}try{if(localStorage.getItem(K)===D){r.setAttribute("data-theme",D);}}catch(e){}paint(r.getAttribute("data-theme")===D);document.addEventListener("click",function(e){var b=e.target&&e.target.closest?e.target.closest("#theme-toggle"):null;if(!b)return;var dark=r.getAttribute("data-theme")===D;if(dark){r.removeAttribute("data-theme");}else{r.setAttribute("data-theme",D);}try{localStorage.setItem(K,dark?"light":D);}catch(x){}paint(!dark);});})();</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transportar acordes de una canción paso a paso — VoxoMix</title>
+  <meta name="description" content="Aprende a transportar acordes a tu tono: cuenta semitonos, mueve cada acorde por igual, calcula la cejilla y comprueba de oído. Con tablas de ejemplo.">
+  <meta name="keywords" content="transportar acordes, transportar los acordes de una canción, cómo transportar acordes, cambiar acordes de tono, calcular la cejilla, tabla para transportar acordes">
+  <link rel="canonical" href="https://voxomix.com/es/blog/como-transportar-los-acordes-de-una-cancion">
+  <link rel="alternate" hreflang="tr" href="https://voxomix.com/blog/sarkinin-akorlarini-transpoze-etme">
+  <link rel="alternate" hreflang="en" href="https://voxomix.com/en/blog/how-to-transpose-the-chords-of-a-song">
+  <link rel="alternate" hreflang="es" href="https://voxomix.com/es/blog/como-transportar-los-acordes-de-una-cancion">
+  <link rel="alternate" hreflang="fr" href="https://voxomix.com/fr/blog/transposer-les-accords-dune-chanson">
+  <link rel="alternate" hreflang="de" href="https://voxomix.com/de/blog/akkorde-eines-songs-transponieren">
+  <link rel="alternate" hreflang="it" href="https://voxomix.com/it/blog/trasportare-gli-accordi-di-una-canzone">
+  <link rel="alternate" hreflang="x-default" href="https://voxomix.com/blog/sarkinin-akorlarini-transpoze-etme">
+  <meta name="theme-color" content="#faf8f4">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="VoxoMix">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:url" content="https://voxomix.com/es/blog/como-transportar-los-acordes-de-una-cancion">
+  <meta property="og:title" content="¿Cómo transportar acordes de una canción a tu tono?">
+  <meta property="og:description" content="Cuenta los semitonos, mueve todos los acordes la misma distancia y calcula la cejilla. La forma sencilla de llevar una canción a tu tono.">
+  <meta property="og:image" content="https://voxomix.com/assets/blog/sarkinin-akorlarini-transpoze-etme-og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="article:published_time" content="2026-12-03">
+  <meta property="article:modified_time" content="2026-12-03">
+  <meta property="article:author" content="VoxoMix">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="¿Cómo transportar acordes de una canción a tu tono?">
+  <meta name="twitter:description" content="Cuenta los semitonos, mueve todos los acordes la misma distancia y calcula la cejilla. La forma sencilla de llevar una canción a tu tono.">
+  <meta name="twitter:image" content="https://voxomix.com/assets/blog/sarkinin-akorlarini-transpoze-etme-og.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "¿Cómo transportar acordes de una canción a tu tono?",
+        "description": "Aprende a transportar acordes a tu tono: cuenta semitonos, mueve cada acorde por igual, calcula la cejilla y comprueba de oído. Con tablas de ejemplo.",
+        "image": "https://voxomix.com/assets/blog/sarkinin-akorlarini-transpoze-etme-og.png",
+        "datePublished": "2026-12-03",
+        "dateModified": "2026-12-03",
+        "inLanguage": "es",
+        "author": {
+          "@type": "Organization",
+          "name": "VoxoMix",
+          "url": "https://voxomix.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "VoxoMix",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://voxomix.com/icon-512.png"
+          }
+        },
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://voxomix.com/es/blog/como-transportar-los-acordes-de-una-cancion"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://voxomix.com/es/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://voxomix.com/es/blog"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Transportar acordes",
+            "item": "https://voxomix.com/es/blog/como-transportar-los-acordes-de-una-cancion"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Un acorde menor se vuelve mayor al transportarlo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Todas las notas del acorde se mueven la misma distancia: cambia la raíz, pero el tipo sigue igual. Dos semitonos más abajo, F#m pasa a ser Em y A7 se convierte en G7."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿En qué traste se pone la cejilla?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cuenta hacia atrás desde el tono que quieres oír hasta el tono de las formas que tocas con comodidad. Si quieres que suene en A pero tocar con las formas de G, la diferencia es de dos semitonos: la cejilla va en el traste 2."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cambiar el tono de la grabación es lo mismo que transportar los acordes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Son las dos caras de un mismo desplazamiento. Cambiar el tono de la grabación mueve el sonido; transportar los acordes mueve lo que tocas. Si vas a tocar junto a la grabación, desplaza ambos el mismo número de semitonos."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo transporto los acordes para saxofón o clarinete?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Para clarinete en si bemol, trompeta en si bemol y saxofón tenor, escribe los acordes que suenan dos semitonos más arriba. Para saxofón alto en mi bemol, cuenta tres semitonos hacia abajo. Así, los nombres de los acordes escritos coinciden con las notas de ese instrumento."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Puedo cambiar el tono en el plan gratuito de VoxoMix?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No, el cambio de tono está disponible a partir del plan Basic. En el gratuito ves los acordes de piano de la canción y los transportas a mano contando en la lista de notas de este artículo."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Mi canción se sube a algún servidor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. La separación y la detección de acordes se hacen en tu ordenador Mac (Apple Silicon) o Windows 10/11. Necesitas internet para el primer inicio de sesión y la verificación de la licencia; además, la primera vez que usas la transcripción de letras, el modelo se descarga una vez."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/style.css">
+  <style>
+    .breadcrumb { max-width: 820px; margin: 0 auto; padding: 20px 32px 0; font-size: 13px; color: var(--muted); }
+    .breadcrumb a { color: var(--muted); }
+    .breadcrumb a:hover { color: var(--text); }
+    .legal-content h3 { font-size: 16px; margin: 22px 0 8px; color: var(--text); font-weight: 700; }
+    .legal-content img { width: 100%; height: auto; border: 1px solid var(--border); border-radius: 12px; margin: 22px 0 6px; display: block; }
+    .legal-content blockquote {
+      margin: 20px 0; padding: 14px 18px; border-left: 3px solid var(--accent);
+      background: var(--surface2); border-radius: 0 10px 10px 0; color: var(--muted); font-size: 15px; line-height: 1.7;
+    }
+    .legal-content strong { color: var(--text); }
+    .post-meta { color: var(--muted); font-size: 13px; margin-bottom: 6px; }
+    .toc { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 20px 24px; margin: 24px 0 28px; }
+    .toc strong { display: block; color: var(--text); margin-bottom: 10px; font-size: 15px; }
+    .toc ul { list-style: none; padding-left: 0; margin: 0; columns: 2; column-gap: 28px; }
+    .toc li { margin-bottom: 8px; break-inside: avoid; }
+    .toc a { color: var(--muted); font-size: 14px; }
+    .toc a:hover { color: var(--accent); }
+    .cta-box {
+      margin: 34px 0 8px; padding: 24px 26px; text-align: center;
+      background: linear-gradient(135deg, rgba(108,92,231,0.15), rgba(0,184,148,0.10));
+      border: 1px solid var(--border); border-radius: 16px;
+    }
+    .cta-box p { color: var(--text) !important; font-size: 16px; margin-bottom: 14px; }
+    .cta-box .btn-primary { display: inline-block; }
+    @media (max-width: 640px) { .toc ul { columns: 1; } .breadcrumb { padding: 16px 20px 0; } }
+  </style>
+  <script defer src="/assets/analytics.js?v=4"></script>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+</head>
+<body>
+
+<nav>
+  <a href="/es/" class="nav-logo">
+    <img class="brand-mark brand-light" src="/assets/logo-yatay.svg" alt="VoxoMix" width="111" height="26">
+    <img class="brand-mark brand-dark" src="/assets/logo-yatay-koyu.svg" alt="VoxoMix" width="111" height="26">
+  </a>
+  <div class="nav-links">
+    <a href="/es/#features" data-i18n="nav.features">Funciones</a>
+    <a href="/es/#plans" data-i18n="nav.plans">Planes</a>
+    <a href="/es/blog">Blog</a>
+    <a href="/es/hakkimizda" data-i18n="nav.about">Nosotros</a>
+  </div>
+  <a href="https://voxomix.com/blog/sarkinin-akorlarini-transpoze-etme" class="nav-lang" hreflang="tr" onclick="try{localStorage.setItem('voxomix_site_lang','tr')}catch(e){}">TR</a>
+  <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Tema" data-i18n-aria="nav.theme">
+    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+  <a href="/es/#download" class="nav-cta" data-i18n="nav.cta">Prueba Producer gratis 7 días</a>
+</nav>
+
+<div class="breadcrumb" aria-label="Breadcrumb">
+  <a href="/es/">Inicio</a> › <a href="/es/blog">Blog</a> › <span>Transportar acordes</span>
+</div>
+
+<div class="page-header">
+  <h1>¿Cómo transportar acordes de una canción a tu tono?</h1>
+  <p>De contar semitonos a calcular la cejilla: la forma sencilla de mover los acordes, con tablas de ejemplo</p>
+</div>
+
+<div class="section" style="padding-top:0">
+  <article class="legal-content">
+    <div class="post-meta">Publicado: 3 de diciembre de 2026 · Lectura: ~7 min</div>
+
+<p><strong>Respuesta corta:</strong> para transportar los acordes de una canción, decide primero <strong>cuántos semitonos</strong> vas a moverlos y desplaza después <strong>la raíz de cada acorde esa misma distancia</strong>. El tipo de acorde no cambia: el menor sigue siendo menor y el de séptima conserva su séptima. Por ejemplo, la secuencia A–E–F#m–D, dos semitonos más abajo, queda en G–D–Em–C. Por último, toca los acordes nuevos junto a la canción y compruébalos de oído.</p>
+
+    <p>Este artículo es para quienes cantan acompañándose con la guitarra o el piano. Si una canción te queda alta, no basta con mover la grabación: los acordes que tocas tienen que ir al mismo sitio. Ya explicamos la parte del audio en la guía para <a href="/es/blog/como-cambiar-el-tono-de-una-cancion">cambiar el tono de una canción</a>; aquí nos centramos en transportar acordes. Primero verás el método a mano y luego cómo se hace lo mismo en VoxoMix, nuestra aplicación.</p>
+
+    <img src="/assets/blog/sarkinin-akorlarini-transpoze-etme-kapak.jpg" alt="Guitarra acústica en un soporte de pie en una habitación con luz cálida; al lado, sobre una mesa de madera, unos auriculares y un portátil con dos filas de bloques de colores en la pantalla" width="1600" height="900">
+
+    <div class="toc">
+      <strong>Contenido</strong>
+      <ul>
+        <li><a href="#s1">¿Qué significa transportar acordes?</a></li>
+        <li><a href="#s2">¿Cuántos semitonos tienes que mover?</a></li>
+        <li><a href="#s3">¿Cómo se transportan los acordes a mano?</a></li>
+        <li><a href="#s4">¿Cómo encontrar formas fáciles con la cejilla?</a></li>
+        <li><a href="#s5">¿Cómo se ven los acordes en el nuevo tono en VoxoMix?</a></li>
+        <li><a href="#s6">¿Cómo compruebas los acordes nuevos?</a></li>
+        <li><a href="#s7">¿Qué incluye cada plan?</a></li>
+        <li><a href="#faq">Preguntas frecuentes</a></li>
+      </ul>
+    </div>
+
+    <h2 id="s1">¿Qué significa transportar acordes?</h2>
+
+    <p>Transportar es mover todos los acordes la misma distancia, hacia arriba o hacia abajo. Como se mantiene la separación entre ellos, la canción sigue siendo reconocible. Simplemente suena más grave o más aguda.</p>
+
+    <p>La distancia se mide en <strong>semitonos</strong>. Dos teclas contiguas del piano, contando las negras, están a un semitono; dos trastes seguidos de la guitarra, también. Las doce notas giran en este orden:</p>
+
+    <blockquote>C – C# – D – D# – E – F – F# – G – G# – A – A# – B – (otra vez C)</blockquote>
+
+    <p>Si lees las notas por su nombre en sílabas: C es do, D re, E mi, F fa, G sol, A la y B si. Las notas con sostenido tienen además un nombre con bemol. A# y Bb son la misma tecla, igual que D# y Eb.</p>
+
+    <h2 id="s2">¿Cuántos semitonos tienes que mover?</h2>
+
+    <p>La respuesta está en la frase más aguda de la canción. Canta el estribillo; si te cuesta, baja un semitono y repite el mismo pasaje. Detente donde cantes con comodidad y prueba también la estrofa. Si las notas graves de la estrofa se pierden, has bajado demasiado.</p>
+
+    <p>El instrumento también cuenta en la decisión. Si dos tonos le van igual de bien a tu voz, quédate con el de acordes más fáciles. En la guitarra, las secuencias en torno a G, D, C, A y E se tocan con comodidad gracias a las cuerdas al aire. En el piano, los tonos con pocas teclas negras cansan menos a quien empieza.</p>
+
+    <p>Si no sabes de qué acordes partes, empieza por <a href="/es/blog/como-encontrar-los-acordes-de-una-cancion">encontrar los acordes de la canción</a>. Un acorde equivocado seguirá siendo erróneo en el tono nuevo.</p>
+
+    <img src="/assets/blog/sarkinin-akorlarini-transpoze-etme-1.jpg" alt="Tarjetas azules, amarillas, verdes y rojas colocadas en dos filas sobre una mesa de madera, con un cuaderno abierto en blanco debajo; al lado, un lápiz y unos auriculares" width="1600" height="900" loading="lazy">
+
+    <h2 id="s3">¿Cómo se transportan los acordes a mano?</h2>
+
+    <p>Bastan tres pasos: localiza la raíz, cuenta y vuelve a añadir el tipo. En F#m, la raíz es F# y el tipo, menor. Si cuentas dos semitonos hacia abajo, pasas por F#, F y E; al recuperar el tipo, obtienes Em.</p>
+
+    <ol>
+      <li><strong>Escribe los acordes en orden.</strong> Nuestro ejemplo: A – E – F#m – D.</li>
+      <li><strong>Mueve cada raíz el mismo número de semitonos.</strong> La lista es circular: después de B viene C y, al bajar, después de C viene B.</li>
+      <li><strong>Conserva el tipo tal cual.</strong> Los sufijos m, 7, maj7 y m7 no cambian.</li>
+    </ol>
+
+    <table style="width:100%;border-collapse:collapse;margin:18px 0;font-size:15px">
+      <thead><tr><th style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">Semitonos</th><th style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">Acorde 1</th><th style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">Acorde 2</th><th style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">Acorde 3</th><th style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">Acorde 4</th></tr></thead>
+      <tbody>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>Original</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">A</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">E</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">F#m</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">D</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>−2</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">G</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">D</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">Em</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">C</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>−3</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">F#</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">C#</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">D#m</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">B</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>−5</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">E</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">B</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">C#m</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">A</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>+2</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">B</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">F#</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">G#m</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">E</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>+5</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">D</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">A</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">Bm</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">G</td></tr>
+      </tbody>
+    </table>
+
+    <p>En los acordes con barra se mueven los dos lados: D/F#, dos semitonos más abajo, se convierte en C/E. Cambiar solo la primera letra es un error frecuente y deja la nota del bajo donde no toca.</p>
+
+    <p>Si transportas a menudo la misma secuencia, piensa en los acordes por su grado. En el tono de A, A–E–F#m–D equivale a 1–5–6m–4. Cuando conozcas los grados de una tonalidad, podrás tocar ese patrón en ella sin contar.</p>
+
+    <p>Si quieres profundizar en la teoría, estas entradas de enciclopedia ayudan: <a href="https://es.wikipedia.org/wiki/Transposici%C3%B3n_%28m%C3%BAsica%29" target="_blank" rel="noopener">transposición</a>, <a href="https://es.wikipedia.org/wiki/Instrumento_transpositor" target="_blank" rel="noopener">instrumentos transpositores</a> y <a href="https://es.wikipedia.org/wiki/Capotraste" target="_blank" rel="noopener">cejilla</a>.</p>
+
+    <h2 id="s4">¿Cómo encontrar formas fáciles con la cejilla?</h2>
+
+    <p>La cejilla (o capo) sube el sonido de la forma que pisas tantos semitonos como indica el traste donde la pones. Si tocas la forma de G con la cejilla en el 2, oyes A. Por eso el cálculo va al revés: <strong>desde el acorde que quieres oír, cuenta hacia atrás el número de la cejilla</strong> y tendrás la forma que debes pisar.</p>
+
+    <table style="width:100%;border-collapse:collapse;margin:18px 0;font-size:15px">
+      <thead><tr><th style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">Acordes que suenan</th><th style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">Cejilla</th><th style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">Formas que pisas</th></tr></thead>
+      <tbody>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>A – E – F#m – D</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">2</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">G – D – Em – C</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>B – F# – G#m – E</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">4</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">G – D – Em – C</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>F# – C# – D#m – B</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">4</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">D – A – Bm – G</td></tr>
+      </tbody>
+    </table>
+
+    <p>La cejilla solo sirve para subir. Si quieres bajar la canción, lleva primero los acordes a un tono más grave y, si hace falta, súbelos luego un poco con ella. Tratamos a fondo las formas y los diagramas en el artículo sobre <a href="/es/blog/como-sacar-los-acordes-de-guitarra-de-una-cancion">sacar los acordes de guitarra de una canción</a>.</p>
+
+    <h2 id="s5">¿Cómo se ven los acordes en el nuevo tono en VoxoMix?</h2>
+
+    <p>VoxoMix mueve a la vez la grabación y los acordes de la pantalla, así que cuenta los semitonos por ti. La canción se procesa en tu propio ordenador y no se sube a ningún servidor.</p>
+
+    <ol>
+      <li><strong>Añade la canción.</strong> La aplicación separa los canales y detecta los acordes y el tono.</li>
+      <li><strong>Usa el panel Transportar.</strong> Los botones <strong>−</strong> y <strong>+</strong> desplazan un semitono cada vez; el límite es de seis semitonos hacia abajo y seis hacia arriba. El panel indica el nombre del nuevo tono y cuántos pasos te has movido.</li>
+      <li><strong>Mira el Buscador de acordes.</strong> Los nombres, las teclas del piano y el diagrama de guitarra pasan a la nueva tonalidad.</li>
+      <li><strong>Silencia tu parte.</strong> Pulsa el botón <strong>M</strong> en el canal de tu instrumento y toca tú en su lugar.</li>
+      <li><strong>Vuelve atrás si lo necesitas.</strong> El botón <strong>Volver a la tonalidad original</strong> pone el desplazamiento a cero.</li>
+    </ol>
+
+    <p>También hay límites que conviene conocer. Los comprobamos uno a uno en el código de la propia aplicación en diciembre de 2026:</p>
+
+    <ul>
+      <li><strong>La hoja de acordes en PDF está en el tono original.</strong> El cambio que haces en pantalla no pasa al PDF; escribe tú los acordes nuevos contando en la lista de doce notas.</li>
+      <li><strong>No hay ajuste de cejilla.</strong> La aplicación muestra el acorde que suena; la forma con cejilla la calculas tú.</li>
+      <li><strong>El diagrama de guitarra falla en la familia de F.</strong> No te fíes de la forma que aparece para F, F7, Fmaj7, Fm y Fm7. De la sexta cuerda a la primera, las formas básicas correctas son 1-3-3-2-1-1 para F y 1-3-3-1-1-1 para Fm. La corrección está pendiente.</li>
+      <li><strong>En los acordes de séptima, el diagrama da la tríada básica.</strong> El nombre dice G7, pero la forma de guitarra es la de G.</li>
+      <li><strong>Las notas se escriben con sostenidos.</strong> Verás A# en lugar de Bb y D# en lugar de Eb.</li>
+    </ul>
+
+    <img src="/assets/blog/sarkinin-akorlarini-transpoze-etme-2.jpg" alt="Mujer con auriculares y los ojos cerrados cantando relajada en una habitación luminosa; detrás, un portátil con ondas de sonido azules y moradas en la pantalla" width="1600" height="900" loading="lazy">
+
+    <h2 id="s6">¿Cómo compruebas los acordes nuevos?</h2>
+
+    <p>Pon la grabación en el tono nuevo y toca los acordes encima. Si alguno no encaja, escucha primero la nota del bajo: si el bajo está en otra nota, puede que la raíz esté mal. Si el bajo coincide pero el color no, quizá hayas confundido mayor y menor.</p>
+
+    <p>La detección automática de acordes es un buen punto de partida, no la última palabra. Puede equivocarse en arreglos densos y en cambios rápidos. Si dudas de un pasaje, <a href="/es/blog/ralentizar-cancion-sin-cambiar-el-tono">ralentízalo sin cambiar el tono</a> y vuelve a escucharlo. Si se te atasca un cambio, <a href="/es/blog/como-repetir-una-parte-de-una-cancion-en-bucle">repite en bucle</a> esos dos compases.</p>
+
+    <p>Un plan de práctica de quince minutos:</p>
+
+    <ul>
+      <li><strong>5 minutos:</strong> canta el estribillo, busca el tono cómodo y apunta cuántos semitonos te has movido.</li>
+      <li><strong>5 minutos:</strong> transporta cuatro acordes a mano y compáralos con los de la pantalla.</li>
+      <li><strong>5 minutos:</strong> silencia el canal de tu instrumento, toca los acordes nuevos y canta.</li>
+    </ul>
+
+    <h2 id="s7">¿Qué incluye cada plan?</h2>
+
+    <p>Los acordes en la vista de piano están disponibles también en el plan gratuito. El cambio de tono llega con Basic y el diagrama de guitarra, con Student.</p>
+
+    <table style="width:100%;border-collapse:collapse;margin:18px 0;font-size:15px">
+      <thead><tr><th style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">Plan</th><th style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">Lo importante para transportar acordes</th></tr></thead>
+      <tbody>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>Free</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">2 canciones al mes, hasta 4 minutos, 4 canales, acordes de piano. Sin cambio de tono; transportas los acordes a mano con la lista de notas.</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>Basic</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">10 canciones al mes, hasta 5 minutos, 6 canales; cambio de tono y acordes de piano en la nueva tonalidad.</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>Student</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">50 canciones al mes, hasta 7 minutos; diagrama de guitarra, afinador y hoja de acordes en PDF.</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>Producer</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">Canciones y duración ilimitadas; todo lo de Student, WAV sin pérdida y salida MIDI.</td></tr>
+      </tbody>
+    </table>
+
+    <p>Los precios actuales y las condiciones de la prueba están en la <a href="/es/#plans">sección de planes</a>. La prueba requiere tarjeta y, al terminar el periodo, pasa automáticamente al plan de pago; lee las condiciones de cancelación antes de aceptar.</p>
+
+    <h2 id="faq">Preguntas frecuentes</h2>
+
+    <h3>¿Un acorde menor se vuelve mayor al transportarlo?</h3>
+    <p>No. Todas las notas del acorde se mueven la misma distancia: cambia la raíz, pero el tipo sigue igual. Dos semitonos más abajo, F#m pasa a ser Em y A7 se convierte en G7.</p>
+    <h3>¿En qué traste se pone la cejilla?</h3>
+    <p>Cuenta hacia atrás desde el tono que quieres oír hasta el tono de las formas que tocas con comodidad. Si quieres que suene en A pero tocar con las formas de G, la diferencia es de dos semitonos: la cejilla va en el traste 2.</p>
+    <h3>¿Cambiar el tono de la grabación es lo mismo que transportar los acordes?</h3>
+    <p>Son las dos caras de un mismo desplazamiento. Cambiar el tono de la grabación mueve el sonido; transportar los acordes mueve lo que tocas. Si vas a tocar junto a la grabación, desplaza ambos el mismo número de semitonos.</p>
+    <h3>¿Cómo transporto los acordes para saxofón o clarinete?</h3>
+    <p>Para clarinete en si bemol, trompeta en si bemol y saxofón tenor, escribe los acordes que suenan dos semitonos más arriba. Para saxofón alto en mi bemol, cuenta tres semitonos hacia abajo. Así, los nombres de los acordes escritos coinciden con las notas de ese instrumento.</p>
+    <h3>¿Puedo cambiar el tono en el plan gratuito de VoxoMix?</h3>
+    <p>No, el cambio de tono está disponible a partir del plan Basic. En el gratuito ves los acordes de piano de la canción y los transportas a mano contando en la lista de notas de este artículo.</p>
+    <h3>¿Mi canción se sube a algún servidor?</h3>
+    <p>No. La separación y la detección de acordes se hacen en tu ordenador Mac (Apple Silicon) o Windows 10/11. Necesitas internet para el primer inicio de sesión y la verificación de la licencia; además, la primera vez que usas la transcripción de letras, el modelo se descarga una vez.</p>
+
+    <h2>Conclusión</h2>
+
+<p>Transportar acordes no es cuestión de memoria, sino de contar: <strong>decide cuántos semitonos son</strong>, <strong>mueve cada raíz la misma distancia</strong>, <strong>conserva el tipo</strong> y <strong>comprueba de oído</strong>. En la guitarra, la cejilla convierte los acordes transportados en formas fáciles.</p>
+
+    <p>Elige hoy una canción que te quede alta y transporta únicamente los acordes del estribillo. Incluso dos semitonos pueden cambiar tu forma de cantarla.</p>
+
+    <div class="cta-box">
+      <p>Descarga VoxoMix: mira los acordes de la canción en tu propio ordenador con el plan gratuito y llévalos a otro tono a partir de Basic.</p>
+      <a href="/es/#download" class="btn-primary">Descargar gratis</a>
+    </div>
+
+  </article>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-logo" style="font-size:18px;">
+    <img class="brand-mark brand-light" src="/assets/logo-yatay.svg" alt="VoxoMix" width="111" height="26">
+    <img class="brand-mark brand-dark" src="/assets/logo-yatay-koyu.svg" alt="VoxoMix" width="111" height="26">
+  </div>
+        <p>App de separación de pistas con IA para músicos.</p>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.product">Producto</h4>
+        <a href="/es/#features" data-i18n="nav.features">Funciones</a>
+        <a href="/es/#plans" data-i18n="footer.pricing">Precios</a>
+        <a href="/es/blog">Blog</a>
+        <a href="/es/hakkimizda" data-i18n="nav.about">Nosotros</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.legal">Legal</h4>
+        <a href="/es/kullanim-sartlari">Términos de uso</a>
+        <a href="/es/gizlilik">Política de privacidad</a>
+        <a href="/es/teslimat-iade">Entrega y devoluciones</a>
+        <a href="/es/mesafeli-satis">Contrato de venta a distancia</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p data-i18n="footer.copyright">© 2026 VoxoMix. Todos los derechos reservados.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/i18n.js?v=20"></script>
+</body>
+</html>
