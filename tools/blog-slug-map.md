@@ -24,6 +24,7 @@ URL kalıbı: TR = `https://voxomix.com/blog/<tr>` · diğerleri = `https://voxo
 | Şarkının gitar akorlarını bulma (kulak + diyagram + kapo) | sarkinin-gitar-akorlarini-bulma | how-to-find-the-guitar-chords-of-a-song | como-sacar-los-acordes-de-guitarra-de-una-cancion | trouver-les-accords-guitare-dune-chanson | gitarrenakkorde-eines-songs-herausfinden | trovare-gli-accordi-per-chitarra-di-una-canzone |
 | Şarkının üzerine kendi sesini kaydetme (kayıt kanalı + gecikme) | sarkinin-uzerine-ses-kaydetme | how-to-record-your-voice-over-a-song | como-grabar-tu-voz-sobre-una-cancion | senregistrer-sur-une-chanson | eigene-stimme-ueber-einen-song-aufnehmen | registrare-la-voce-su-una-canzone |
 | Şarkının akorlarını transpoze etme (yarım ses sayma + kapo + yeni tonda akorlar) | sarkinin-akorlarini-transpoze-etme | how-to-transpose-the-chords-of-a-song | como-transportar-los-acordes-de-una-cancion | transposer-les-accords-dune-chanson | akkorde-eines-songs-transponieren | trasportare-gli-accordi-di-una-canzone |
+| Gitar akort etme (standart akort + şarkıya göre akort, yarım ses pes) | gitar-akort-etme | how-to-tune-a-guitar | como-afinar-la-guitarra | accorder-sa-guitare | gitarre-stimmen | come-accordare-la-chitarra |
 
 ## og:locale
 tr→tr_TR · en→en_US · es→es_ES · fr→fr_FR · de→de_DE · it→it_IT

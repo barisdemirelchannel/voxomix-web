@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <script>/*tema*/(function(){var r=document.documentElement,D="dark",K="voxomix_theme";function paint(d){var m=document.querySelector('meta[name="theme-color"]');if(m)m.content=d?"#08080a":"#faf8f4";}try{if(localStorage.getItem(K)===D){r.setAttribute("data-theme",D);}}catch(e){}paint(r.getAttribute("data-theme")===D);document.addEventListener("click",function(e){var b=e.target&&e.target.closest?e.target.closest("#theme-toggle"):null;if(!b)return;var dark=r.getAttribute("data-theme")===D;if(dark){r.removeAttribute("data-theme");}else{r.setAttribute("data-theme",D);}try{localStorage.setItem(K,dark?"light":D);}catch(x){}paint(!dark);});})();</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accorder sa guitare : standard ou selon la chanson — VoxoMix</title>
+  <meta name="description" content="Accorder sa guitare pas à pas : notes de l&#x27;accord standard, lecture de l&#x27;accordeur, méthode de la 5e case et que faire si la chanson est un demi-ton plus bas.">
+  <meta name="keywords" content="accorder sa guitare, accorder une guitare, accordeur guitare, accordage standard guitare, accorder sa guitare un demi-ton plus bas, méthode de la 5e case">
+  <link rel="canonical" href="https://voxomix.com/fr/blog/accorder-sa-guitare">
+  <link rel="alternate" hreflang="tr" href="https://voxomix.com/blog/gitar-akort-etme">
+  <link rel="alternate" hreflang="en" href="https://voxomix.com/en/blog/how-to-tune-a-guitar">
+  <link rel="alternate" hreflang="es" href="https://voxomix.com/es/blog/como-afinar-la-guitarra">
+  <link rel="alternate" hreflang="fr" href="https://voxomix.com/fr/blog/accorder-sa-guitare">
+  <link rel="alternate" hreflang="de" href="https://voxomix.com/de/blog/gitarre-stimmen">
+  <link rel="alternate" hreflang="it" href="https://voxomix.com/it/blog/come-accordare-la-chitarra">
+  <link rel="alternate" hreflang="x-default" href="https://voxomix.com/blog/gitar-akort-etme">
+  <meta name="theme-color" content="#faf8f4">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="VoxoMix">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:url" content="https://voxomix.com/fr/blog/accorder-sa-guitare">
+  <meta property="og:title" content="Comment accorder sa guitare ? Accordage standard et accordage selon la chanson">
+  <meta property="og:description" content="Mets ta guitare en accordage standard, lis l&#x27;aiguille de l&#x27;accordeur et vérifie l&#x27;accord avec la chanson. Deux options pour les morceaux un demi-ton plus bas.">
+  <meta property="og:image" content="https://voxomix.com/assets/blog/gitar-akort-etme-og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="article:published_time" content="2026-12-09">
+  <meta property="article:modified_time" content="2026-12-09">
+  <meta property="article:author" content="VoxoMix">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Comment accorder sa guitare ? Accordage standard et accordage selon la chanson">
+  <meta name="twitter:description" content="Mets ta guitare en accordage standard, lis l&#x27;aiguille de l&#x27;accordeur et vérifie l&#x27;accord avec la chanson. Deux options pour les morceaux un demi-ton plus bas.">
+  <meta name="twitter:image" content="https://voxomix.com/assets/blog/gitar-akort-etme-og.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "Comment accorder sa guitare ? Accordage standard et accordage selon la chanson",
+        "description": "Accorder sa guitare pas à pas : notes de l'accord standard, lecture de l'accordeur, méthode de la 5e case et que faire si la chanson est un demi-ton plus bas.",
+        "image": "https://voxomix.com/assets/blog/gitar-akort-etme-og.png",
+        "datePublished": "2026-12-09",
+        "dateModified": "2026-12-09",
+        "inLanguage": "fr",
+        "author": {
+          "@type": "Organization",
+          "name": "VoxoMix",
+          "url": "https://voxomix.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "VoxoMix",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://voxomix.com/icon-512.png"
+          }
+        },
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://voxomix.com/fr/blog/accorder-sa-guitare"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Accueil",
+            "item": "https://voxomix.com/fr/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://voxomix.com/fr/blog"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Accorder sa guitare",
+            "item": "https://voxomix.com/fr/blog/accorder-sa-guitare"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "À quelle fréquence accorder sa guitare ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Avant chaque séance. Chaleur, humidité, transport et cordes neuves dérèglent l'accord."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Par quelle corde commencer ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "En général par la 6e, la plus grave. L'ordre importe peu, mais fais toujours un second tour : tendre une corde décale les autres."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Qu'est-ce que l'accordage un demi-ton plus bas ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Les six cordes descendent d'un demi-ton : D#, G#, C#, F#, A#, D#. Les formes d'accords restent les mêmes, tout sonne un demi-ton plus bas. Certains morceaux sont enregistrés ainsi."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Pourquoi l'accordeur affiche-t-il la mauvaise note ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Si la corde s'écarte de plus d'un quart de ton (50 cents) de la note visée, l'accordeur affiche la note voisine. Tends ou détends doucement jusqu'à la bonne note, puis affine avec l'aiguille."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "L'accordeur de VoxoMix est-il gratuit ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Non. L'écran d'accordage est visible avec toutes les offres, mais lancer l'accordeur demande Student ou plus. Avec l'offre gratuite, utilise la méthode de la 5e case."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Ma chanson est-elle envoyée sur un serveur ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Non. La séparation, la détection des accords et l'accordage se font sur ton Mac (Apple Silicon) ou ton PC Windows 10/11. Internet est nécessaire pour la première connexion et la vérification de la licence ; le modèle de transcription des paroles se télécharge aussi une fois, à sa première utilisation."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/style.css">
+  <style>
+    .breadcrumb { max-width: 820px; margin: 0 auto; padding: 20px 32px 0; font-size: 13px; color: var(--muted); }
+    .breadcrumb a { color: var(--muted); }
+    .breadcrumb a:hover { color: var(--text); }
+    .legal-content h3 { font-size: 16px; margin: 22px 0 8px; color: var(--text); font-weight: 700; }
+    .legal-content img { width: 100%; height: auto; border: 1px solid var(--border); border-radius: 12px; margin: 22px 0 6px; display: block; }
+    .legal-content blockquote {
+      margin: 20px 0; padding: 14px 18px; border-left: 3px solid var(--accent);
+      background: var(--surface2); border-radius: 0 10px 10px 0; color: var(--muted); font-size: 15px; line-height: 1.7;
+    }
+    .legal-content strong { color: var(--text); }
+    .post-meta { color: var(--muted); font-size: 13px; margin-bottom: 6px; }
+    .toc { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 20px 24px; margin: 24px 0 28px; }
+    .toc strong { display: block; color: var(--text); margin-bottom: 10px; font-size: 15px; }
+    .toc ul { list-style: none; padding-left: 0; margin: 0; columns: 2; column-gap: 28px; }
+    .toc li { margin-bottom: 8px; break-inside: avoid; }
+    .toc a { color: var(--muted); font-size: 14px; }
+    .toc a:hover { color: var(--accent); }
+    .cta-box {
+      margin: 34px 0 8px; padding: 24px 26px; text-align: center;
+      background: linear-gradient(135deg, rgba(108,92,231,0.15), rgba(0,184,148,0.10));
+      border: 1px solid var(--border); border-radius: 16px;
+    }
+    .cta-box p { color: var(--text) !important; font-size: 16px; margin-bottom: 14px; }
+    .cta-box .btn-primary { display: inline-block; }
+    @media (max-width: 640px) { .toc ul { columns: 1; } .breadcrumb { padding: 16px 20px 0; } }
+  </style>
+  <script defer src="/assets/analytics.js?v=4"></script>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+</head>
+<body>
+
+<nav>
+  <a href="/fr/" class="nav-logo">
+    <img class="brand-mark brand-light" src="/assets/logo-yatay.svg" alt="VoxoMix" width="111" height="26">
+    <img class="brand-mark brand-dark" src="/assets/logo-yatay-koyu.svg" alt="VoxoMix" width="111" height="26">
+  </a>
+  <div class="nav-links">
+    <a href="/fr/#features" data-i18n="nav.features">Fonctionnalités</a>
+    <a href="/fr/#plans" data-i18n="nav.plans">Offres</a>
+    <a href="/fr/blog">Blog</a>
+    <a href="/fr/hakkimizda" data-i18n="nav.about">À propos</a>
+  </div>
+  <a href="https://voxomix.com/blog/gitar-akort-etme" class="nav-lang" hreflang="tr" onclick="try{localStorage.setItem('voxomix_site_lang','tr')}catch(e){}">TR</a>
+  <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Tema" data-i18n-aria="nav.theme">
+    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+  <a href="/fr/#download" class="nav-cta" data-i18n="nav.cta">Essayer Producer 7 jours gratuits</a>
+</nav>
+
+<div class="breadcrumb" aria-label="Breadcrumb">
+  <a href="/fr/">Accueil</a> › <a href="/fr/blog">Blog</a> › <span>Accorder sa guitare</span>
+</div>
+
+<div class="page-header">
+  <h1>Comment accorder sa guitare ? Accordage standard et accordage selon la chanson</h1>
+  <p>De la bonne note sur chaque corde jusqu&#x27;à l&#x27;accordage qui ne colle pas à la chanson, étape par étape</p>
+</div>
+
+<div class="section" style="padding-top:0">
+  <article class="legal-content">
+    <div class="post-meta">Publié le 9 décembre 2026 · Lecture ~7 min</div>
+
+<p><strong>Réponse courte :</strong> pour accorder sa guitare, règle les six cordes, de la plus grave à la plus aiguë, sur <strong>E, A, D, G, B, E</strong>. Joue chaque corde seule et regarde l'aiguille de ton accordeur : trop bas, tends la corde avec la mécanique ; trop haut, détends-la. Aiguille au centre, la corde est juste. Joue ensuite avec une chanson : si ta guitare ne colle pas, le morceau a peut-être été enregistré dans un autre accordage.</p>
+
+    <p>Pour les guitaristes qui jouent sur des chansons : accordage standard, accordeur, méthode sans accordeur, puis une question souvent oubliée : <strong>pourquoi une guitare juste ne colle-t-elle pas à la chanson ?</strong> Exemples dans VoxoMix, notre application ; la méthode vaut pour tout accordeur.</p>
+
+    <img src="/assets/blog/gitar-akort-etme-kapak.jpg" alt="Coin de travail à la lumière chaude : sur l'ordinateur portable, un indicateur d'accordage vert avec l'aiguille au centre, à côté d'un casque et d'une guitare acoustique posée sur un stand" width="1600" height="900">
+
+    <div class="toc">
+      <strong>Sommaire</strong>
+      <ul>
+        <li><a href="#s1">Quelles notes pour l'accordage standard ?</a></li>
+        <li><a href="#s2">Comment lire un accordeur ?</a></li>
+        <li><a href="#s3">Comment accorder une guitare pas à pas ?</a></li>
+        <li><a href="#s4">Comment accorder sa guitare sans accordeur ?</a></li>
+        <li><a href="#s5">Que faire si ta guitare ne colle pas à la chanson ?</a></li>
+        <li><a href="#s6">Comment accorder basse, ukulélé, violon et violoncelle ?</a></li>
+        <li><a href="#s7">Que contient chaque offre ?</a></li>
+        <li><a href="#faq">Questions fréquentes</a></li>
+      </ul>
+    </div>
+
+    <h2 id="s1">Quelles notes pour l'accordage standard ?</h2>
+
+    <p>En accordage standard, les six cordes sont réglées, de la plus grave à la plus aiguë, sur <strong>E, A, D, G, B, E</strong>. En notation syllabique : E = mi, A = la, D = ré, G = sol, B = si. Les deux cordes de E donnent la même note, à deux octaves d'écart.</p>
+
+    <table style="width:100%;border-collapse:collapse;margin:18px 0;font-size:15px">
+      <thead><tr><th style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">Corde</th><th style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">Note</th><th style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">Fréquence</th></tr></thead>
+      <tbody>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">6e corde (la plus grave)</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">E2</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">82,41 Hz</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">5e corde</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">A2</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">110,00 Hz</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">4e corde</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">D3</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">146,83 Hz</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">3e corde</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">G3</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">196,00 Hz</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">2e corde</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">B3</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">246,94 Hz</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">1re corde (la plus aiguë)</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">E4</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">329,63 Hz</td></tr>
+      </tbody>
+    </table>
+
+    <p>Ces fréquences suivent la référence courante, la = 440 Hz. Le chiffre après la lettre indique l'octave, comme sur l'accordeur. Plus tu tends la corde, plus le son monte ; plus tu la détends, plus il descend.</p>
+
+    <h2 id="s2">Comment lire un accordeur ?</h2>
+
+    <p>Un accordeur écoute ton son et indique deux choses : <strong>la note la plus proche</strong> et <strong>ton écart</strong>. Cet écart se mesure en cents ; un demi-ton vaut 100 cents. Une valeur négative signifie trop bas, une valeur positive trop haut.</p>
+
+    <ul>
+      <li><strong>Bonne note, aiguille à gauche :</strong> la corde est un peu basse. Tends-la doucement.</li>
+      <li><strong>Bonne note, aiguille à droite :</strong> la corde est un peu haute. Détends-la un peu, puis remonte.</li>
+      <li><strong>Mauvaise note :</strong> la corde est si loin que l'accordeur entend la note voisine. G# sur la 5e corde ? Elle est bien trop basse ; tends-la jusqu'à A.</li>
+    </ul>
+
+    <p>Règle d'or : approche la note <strong>par en dessous</strong>. Si tu accordes en descendant, le jeu de la mécanique se rattrape en jouant et la corde se désaccorde vite. Tu as dépassé ? Redescends un peu, puis remonte.</p>
+
+    <h2 id="s3">Comment accorder une guitare pas à pas ?</h2>
+
+    <p>Cet ordre vaut pour tout accordeur ; les noms d'écran sont ceux de VoxoMix.</p>
+
+    <ol>
+      <li><strong>Choisis un endroit calme.</strong> L'accordeur écoute par le micro ; télé ou conversation brouillent la mesure.</li>
+      <li><strong>Ouvre l'écran d'accordage.</strong> Dans VoxoMix, ouvre <strong>Accordeur</strong> dans le menu de gauche, choisis <strong>Guitare</strong> sur l'écran <strong>Accordeur d'instrument</strong>, puis clique sur <strong>Démarrer l'accordeur</strong>. L'accès au micro est demandé une fois, au premier lancement.</li>
+      <li><strong>Joue la 6e corde seule.</strong> Pince-la une fois, au doigt ou au médiator, et laisse sonner. Une note isolée donne la lecture la plus nette.</li>
+      <li><strong>Tourne la mécanique selon le message.</strong> Si l'écran affiche <strong>"Trop bas — tendez ▲"</strong>, tends la corde ; s'il affiche <strong>"Trop haut — détendez ▼"</strong>, détends-la. Tourne par petits gestes et rejoue la corde à chaque fois.</li>
+      <li><strong>Attends le message "Juste ✓".</strong> VoxoMix affiche la note en vert dès que l'écart reste à plus ou moins 5 cents.</li>
+      <li><strong>Recommence avec les autres cordes.</strong> Règle les cordes 5, 4, 3, 2 et 1 dans cet ordre. Les boutons de cordes, en bas de l'écran, montrent la corde en cours ; touches-en un pour entendre sa note de référence.</li>
+      <li><strong>Fais un second tour.</strong> Tendre une corde modifie la tension du manche et décale les autres. Au second tour, restent en général de petites retouches.</li>
+    </ol>
+
+    <img src="/assets/blog/gitar-akort-etme-1.jpg" alt="Gros plan sur la tête d'une guitare acoustique : une main tourne lentement l'une des mécaniques" width="1600" height="900" loading="lazy">
+
+    <p>Des cordes neuves se détendent et baissent souvent les premiers jours. Rien d'anormal : vérifie l'accord avant chaque séance pendant quelques jours.</p>
+
+    <h2 id="s4">Comment accorder sa guitare sans accordeur ?</h2>
+
+    <p>Sans accordeur, accorde la guitare sur elle-même avec la <strong>méthode de la 5e case</strong>. Elle suppose la 6e corde juste. Chaque paire ci-dessous doit sonner à l'unisson :</p>
+
+    <ul>
+      <li>6e corde en 5e case (A) et 5e corde à vide.</li>
+      <li>5e corde en 5e case (D) et 4e corde à vide.</li>
+      <li>4e corde en 5e case (G) et 3e corde à vide.</li>
+      <li>3e corde en <strong>4e case</strong> (B) et 2e corde à vide : c'est l'exception.</li>
+      <li>2e corde en 5e case (E) et 1re corde à vide.</li>
+    </ul>
+
+    <p>Quand les deux sons se rapprochent, le battement « wouwou » ralentit ; quand il disparaît, les cordes sont égales. La guitare est alors juste avec elle-même, pas forcément à la bonne hauteur : si la 6e corde est basse, tout l'est. Pour jouer avec un enregistrement ou un autre instrument, accorde d'abord la 6e corde sur une référence.</p>
+
+    <h2 id="s5">Que faire si ta guitare ne colle pas à la chanson ?</h2>
+
+    <p>Guitare juste, accords corrects, mais tout sonne « faux » avec la chanson ? Le problème vient sans doute de l'enregistrement. Certains morceaux utilisent un accordage non standard, le plus souvent <strong>l'accordage un demi-ton plus bas</strong> : les six cordes descendent d'un demi-ton.</p>
+
+    <p>Comment le repérer ? Pendant la chanson, joue la 6e corde à vide. Si elle sonne toujours un peu plus aigu que la note de basse du morceau et que tes accords tombent juste une case plus bas, c'est sans doute cet accordage. Autre indice : la recherche d'accords affiche D#, G# ou A# là où tu attendais E, A ou B.</p>
+
+    <table style="width:100%;border-collapse:collapse;margin:18px 0;font-size:15px">
+      <thead><tr><th style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">Corde</th><th style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">Standard</th><th style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">Un demi-ton plus bas</th><th style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">Drop D</th></tr></thead>
+      <tbody>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">6e corde</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">E2</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">D#2</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">D2</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">5e corde</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">A2</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">G#2</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">A2</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">4e corde</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">D3</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">C#3</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">D3</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">3e corde</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">G3</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">F#3</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">G3</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">2e corde</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">B3</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">A#3</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">B3</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">1re corde</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">E4</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">D#4</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">E4</td></tr>
+      </tbody>
+    </table>
+
+    <p>Le tableau note cet accordage en dièses, car l'accordeur de VoxoMix affiche les notes avec des dièses : D# est le même son que mi bémol (Eb). Deux options :</p>
+
+    <ul>
+      <li><strong>Amène la guitare à la chanson.</strong> Détends chaque corde d'un demi-ton jusqu'aux notes de la colonne « Un demi-ton plus bas ». L'accordeur affichant la note la plus proche, il marche aussi hors accordage standard. Tes formes d'accords ne changent pas ; tout sonne un demi-ton plus bas.</li>
+      <li><strong>Amène la chanson à la guitare.</strong> Garde ta guitare en standard et monte la chanson d'un demi-ton. Dans VoxoMix, le bouton <strong>+</strong> du panneau <strong>Transposition</strong> décale la chanson d'un demi-ton, et les accords s'affichent dans la nouvelle tonalité. Détails dans le guide pour <a href="/fr/blog/changer-la-tonalite-dune-chanson">changer la tonalité d'une chanson</a>.</li>
+    </ul>
+
+    <p>Pour relever les formes, vois comment <a href="/fr/blog/trouver-les-accords-guitare-dune-chanson">trouver les accords guitare d'une chanson</a>, puis <a href="/fr/blog/transposer-les-accords-dune-chanson">transposer les accords d'une chanson</a>.</p>
+
+    <p>Une limite honnête : certains vieux enregistrements sont décalés de moins d'un demi-ton, de quelques dizaines de cents par exemple. L'accordeur de VoxoMix fixe le la à 440 Hz, et la transposition avance par demi-tons. Dans ce cas, accorde à l'oreille : repère une note tenue dans la chanson, joue-la sur la guitare et ajuste la corde jusqu'à ce que le battement disparaisse.</p>
+
+    <img src="/assets/blog/gitar-akort-etme-2.jpg" alt="Basse, ukulélé, violon et violoncelle côte à côte, avec à l'arrière un ordinateur portable à l'écran allumé" width="1600" height="900" loading="lazy">
+
+    <h2 id="s6">Comment accorder basse, ukulélé, violon et violoncelle ?</h2>
+
+    <p>Même logique pour les autres instruments à cordes, avec d'autres notes cibles. L'écran d'accordage de VoxoMix propose aussi des réglages pour ces quatre instruments :</p>
+
+    <table style="width:100%;border-collapse:collapse;margin:18px 0;font-size:15px">
+      <thead><tr><th style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">Instrument</th><th style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">Cordes (de la plus grave à la plus aiguë, ou ordre de jeu)</th></tr></thead>
+      <tbody>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>Basse</strong> (4 cordes)</td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">E1, A1, D2, G2</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>Ukulélé</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">G4, C4, E4, A4 (la corde de G est accordée aiguë)</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>Violon</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">G3, D4, A4, E5</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>Violoncelle</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">C2, G2, D3, A3</td></tr>
+      </tbody>
+    </table>
+
+    <p>Certains micros d'ordinateur portable entendent mal la corde la plus grave de la basse. Joue-la plus fort ou utilise l'harmonique naturelle de la 12e case : même note, une octave plus haut. Pour travailler à la basse, vois comment <a href="/fr/blog/isoler-la-basse-dune-chanson">isoler la basse d'une chanson</a>.</p>
+
+    <h2 id="s7">Que contient chaque offre ?</h2>
+
+    <p>L'écran d'accordage s'affiche avec toutes les offres ; lancer l'accordeur demande Student ou plus. Le changement de tonalité commence avec Basic.</p>
+
+    <table style="width:100%;border-collapse:collapse;margin:18px 0;font-size:15px">
+      <thead><tr><th style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">Offre</th><th style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">Pour accorder et suivre la chanson</th></tr></thead>
+      <tbody>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>Free</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">2 chansons par mois, accords au piano. Ni accordeur ni changement de tonalité.</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>Basic</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">10 chansons par mois ; changement de tonalité, pour caler la chanson sur ta guitare en standard.</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>Student</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">50 chansons par mois ; accordeur, diagramme de guitare et grille d'accords en PDF.</td></tr>
+        <tr><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top"><strong>Producer</strong></td><td style="border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top">Chansons illimitées ; tout le contenu de Student, export WAV sans perte et MIDI.</td></tr>
+      </tbody>
+    </table>
+
+    <p>Les tarifs à jour et les conditions de l'essai figurent dans la <a href="/fr/#plans">section des offres</a>. L'essai demande une carte bancaire et bascule automatiquement vers l'offre payante à son terme. Lis les conditions d'annulation avant de confirmer.</p>
+
+    <h2 id="faq">Questions fréquentes</h2>
+
+    <h3>À quelle fréquence accorder sa guitare ?</h3>
+    <p>Avant chaque séance. Chaleur, humidité, transport et cordes neuves dérèglent l&#x27;accord.</p>
+    <h3>Par quelle corde commencer ?</h3>
+    <p>En général par la 6e, la plus grave. L&#x27;ordre importe peu, mais fais toujours un second tour : tendre une corde décale les autres.</p>
+    <h3>Qu&#x27;est-ce que l&#x27;accordage un demi-ton plus bas ?</h3>
+    <p>Les six cordes descendent d&#x27;un demi-ton : D#, G#, C#, F#, A#, D#. Les formes d&#x27;accords restent les mêmes, tout sonne un demi-ton plus bas. Certains morceaux sont enregistrés ainsi.</p>
+    <h3>Pourquoi l&#x27;accordeur affiche-t-il la mauvaise note ?</h3>
+    <p>Si la corde s&#x27;écarte de plus d&#x27;un quart de ton (50 cents) de la note visée, l&#x27;accordeur affiche la note voisine. Tends ou détends doucement jusqu&#x27;à la bonne note, puis affine avec l&#x27;aiguille.</p>
+    <h3>L&#x27;accordeur de VoxoMix est-il gratuit ?</h3>
+    <p>Non. L&#x27;écran d&#x27;accordage est visible avec toutes les offres, mais lancer l&#x27;accordeur demande Student ou plus. Avec l&#x27;offre gratuite, utilise la méthode de la 5e case.</p>
+    <h3>Ma chanson est-elle envoyée sur un serveur ?</h3>
+    <p>Non. La séparation, la détection des accords et l&#x27;accordage se font sur ton Mac (Apple Silicon) ou ton PC Windows 10/11. Internet est nécessaire pour la première connexion et la vérification de la licence ; le modèle de transcription des paroles se télécharge aussi une fois, à sa première utilisation.</p>
+
+    <h2>Conclusion</h2>
+
+<p>Accorder sa guitare tient en quatre gestes : <strong>connaître les notes</strong> (E, A, D, G, B, E), <strong>approcher par en dessous</strong>, <strong>faire un second tour</strong>, <strong>vérifier avec la chanson</strong>. Ta guitare ne colle pas au morceau ? Pense d'abord à l'accordage un demi-ton plus bas, et amène la guitare à la chanson ou l'inverse.</p>
+
+    <p>Accorde-toi aujourd'hui et joue le premier refrain d'une chanson que tu aimes. Si ça ne colle pas, reviens à <a href="#s5">la partie sur la chanson</a>.</p>
+
+    <div class="cta-box">
+      <p>Télécharge VoxoMix : vois les accords de ta chanson avec l&#x27;offre gratuite, change la tonalité avec Basic et utilise l&#x27;accordeur avec Student.</p>
+      <a href="/fr/#download" class="btn-primary">Télécharger gratuitement</a>
+    </div>
+
+  </article>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-logo" style="font-size:18px;">
+    <img class="brand-mark brand-light" src="/assets/logo-yatay.svg" alt="VoxoMix" width="111" height="26">
+    <img class="brand-mark brand-dark" src="/assets/logo-yatay-koyu.svg" alt="VoxoMix" width="111" height="26">
+  </div>
+        <p>Appli de séparation de pistes par IA pour les musiciens.</p>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.product">Produit</h4>
+        <a href="/fr/#features" data-i18n="nav.features">Fonctionnalités</a>
+        <a href="/fr/#plans" data-i18n="footer.pricing">Tarifs</a>
+        <a href="/fr/blog">Blog</a>
+        <a href="/fr/hakkimizda" data-i18n="nav.about">À propos</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.legal">Mentions légales</h4>
+        <a href="/fr/kullanim-sartlari">Conditions d'utilisation</a>
+        <a href="/fr/gizlilik">Politique de confidentialité</a>
+        <a href="/fr/teslimat-iade">Livraison et retours</a>
+        <a href="/fr/mesafeli-satis">Contrat de vente à distance</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p data-i18n="footer.copyright">© 2026 VoxoMix. Tous droits réservés.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/i18n.js?v=20"></script>
+</body>
+</html>
