@@ -56,6 +56,16 @@ for key, langs in POSTS.items():
     for lang in ['tr','en','es','fr','de','it']:
         mod = POST_MOD[key] if (lang in ('tr','en') or key in ('sarkinin_melodisini_kula','gitar_akort_etme','sarkinin_akorlarini_tran','sarkinin_uzerine_ses_kay','sarkinin_gitar_akorlarin','kanal_ayirma_programi_na','sarkinin_sozlerini_cikar','sarkinin_bir_bolumunu_do','sarkidan_bas_ayirma','sarkinin_piyano_akorlari','bpm','karaoke','key','vocals','chords','instrument','howto')) else TODAY
         U(f"{base(lang)}/blog/{langs[lang]}", mod, 'monthly', POST_PRIO[key])
+# Araç sayfaları — ürün sayfaları, blog değil. ŞİMDİLİK YALNIZ İNGİLİZCE:
+# başka dil sürümü yok, o yüzden hreflang da verilmiyor (22.12.2026).
+# Karşılığı açılan dil olursa buraya diller eklenir.
+TOOLS = {
+  'remove-guitar-from-song': {'langs': ['en'], 'mod': '2026-12-22', 'prio': '0.8'},
+}
+for slug, meta in TOOLS.items():
+    for lang in meta['langs']:
+        U(f"{base(lang)}/{slug}", meta['mod'], 'monthly', meta['prio'])
+
 # Legal — 10.11.2026'dan beri 6 dilde (tools/build-legal-lang.py üretiyor)
 for slug in ['kullanim-sartlari','gizlilik','mesafeli-satis','teslimat-iade']:
     for lang in ['tr','en','es','fr','de','it']:
