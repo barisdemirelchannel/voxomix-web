@@ -101,34 +101,34 @@ CAT = {
 CHROME = {
     'es': {
         'title': 'Blog de VoxoMix — Guías y consejos',
-        'desc': 'El blog de VoxoMix: guías, consejos y tutoriales sobre separación de pistas, detección de acordes, análisis de BPM y producción musical con IA para Mac.',
-        'ogd': 'Guías y consejos sobre separación de pistas, detección de acordes y producción musical con IA para Mac.',
-        'schema_desc': 'Guías y consejos sobre separación de pistas, detección de acordes, análisis de BPM y producción musical con IA para Mac.',
-        'h1': 'Blog de VoxoMix', 'sub': 'Guías sobre separación de pistas, detección de acordes y producción musical con IA para Mac',
+        'desc': 'El blog de VoxoMix: guías, consejos y tutoriales sobre separación de pistas, detección de acordes, análisis de BPM y producción musical con IA para Mac y Windows.',
+        'ogd': 'Guías y consejos sobre separación de pistas, detección de acordes y producción musical con IA para Mac y Windows.',
+        'schema_desc': 'Guías y consejos sobre separación de pistas, detección de acordes, análisis de BPM y producción musical con IA para Mac y Windows.',
+        'h1': 'Blog de VoxoMix', 'sub': 'Guías sobre separación de pistas, detección de acordes y producción musical con IA para Mac y Windows',
         'read_more': 'Leer más →', 'min': 'min de lectura', 'home': 'Inicio', 'blog': 'Blog',
     },
     'fr': {
         'title': 'Blog VoxoMix — Guides et conseils',
-        'desc': "Le blog VoxoMix : guides, conseils et tutoriels sur la séparation de pistes, la détection d'accords, l'analyse du BPM et la production musicale par IA pour Mac.",
-        'ogd': "Guides et conseils sur la séparation de pistes, la détection d'accords et la production musicale par IA pour Mac.",
-        'schema_desc': "Guides et conseils sur la séparation de pistes, la détection d'accords, l'analyse du BPM et la production musicale par IA pour Mac.",
-        'h1': 'Blog VoxoMix', 'sub': "Guides sur la séparation de pistes, la détection d'accords et la production musicale par IA pour Mac",
+        'desc': "Le blog VoxoMix : guides et conseils sur la séparation de pistes, la détection d'accords, l'analyse du BPM et la production musicale par IA pour Mac et Windows.",
+        'ogd': "Guides et conseils sur la séparation de pistes, la détection d'accords et la production musicale par IA pour Mac et Windows.",
+        'schema_desc': "Guides et conseils sur la séparation de pistes, la détection d'accords, l'analyse du BPM et la production musicale par IA pour Mac et Windows.",
+        'h1': 'Blog VoxoMix', 'sub': "Guides sur la séparation de pistes, la détection d'accords et la production musicale par IA pour Mac et Windows",
         'read_more': 'Lire la suite →', 'min': 'min de lecture', 'home': 'Accueil', 'blog': 'Blog',
     },
     'de': {
         'title': 'VoxoMix Blog — Guides & Tipps',
-        'desc': 'Der VoxoMix-Blog: Guides, Tipps und Tutorials zu Stem-Trennung, Akkorderkennung, BPM-Analyse und KI-Musikproduktion für den Mac.',
-        'ogd': 'Guides und Tipps zu Stem-Trennung, Akkorderkennung und KI-Musikproduktion für den Mac.',
-        'schema_desc': 'Guides und Tipps zu Stem-Trennung, Akkorderkennung, BPM-Analyse und KI-Musikproduktion für den Mac.',
-        'h1': 'VoxoMix Blog', 'sub': 'Guides zu Stem-Trennung, Akkorderkennung und KI-Musikproduktion für den Mac',
+        'desc': 'Der VoxoMix-Blog: Guides, Tipps und Tutorials zu Stem-Trennung, Akkorderkennung, BPM-Analyse und KI-Musikproduktion für Mac und Windows.',
+        'ogd': 'Guides und Tipps zu Stem-Trennung, Akkorderkennung und KI-Musikproduktion für Mac und Windows.',
+        'schema_desc': 'Guides und Tipps zu Stem-Trennung, Akkorderkennung, BPM-Analyse und KI-Musikproduktion für Mac und Windows.',
+        'h1': 'VoxoMix Blog', 'sub': 'Guides zu Stem-Trennung, Akkorderkennung und KI-Musikproduktion für Mac und Windows',
         'read_more': 'Weiterlesen →', 'min': 'Min. Lesezeit', 'home': 'Start', 'blog': 'Blog',
     },
     'it': {
         'title': 'Blog di VoxoMix — Guide e consigli',
-        'desc': 'Il blog di VoxoMix: guide, consigli e tutorial su separazione delle tracce, riconoscimento degli accordi, analisi del BPM e produzione musicale con IA per Mac.',
-        'ogd': 'Guide e consigli su separazione delle tracce, riconoscimento degli accordi e produzione musicale con IA per Mac.',
-        'schema_desc': 'Guide e consigli su separazione delle tracce, riconoscimento degli accordi, analisi del BPM e produzione musicale con IA per Mac.',
-        'h1': 'Blog di VoxoMix', 'sub': 'Guide su separazione delle tracce, riconoscimento degli accordi e produzione musicale con IA per Mac',
+        'desc': 'Il blog di VoxoMix: guide e consigli su separazione delle tracce, riconoscimento degli accordi, analisi del BPM e produzione musicale con IA per Mac e Windows.',
+        'ogd': 'Guide e consigli su separazione delle tracce, riconoscimento degli accordi e produzione musicale con IA per Mac e Windows.',
+        'schema_desc': 'Guide e consigli su separazione delle tracce, riconoscimento degli accordi, analisi del BPM e produzione musicale con IA per Mac e Windows.',
+        'h1': 'Blog di VoxoMix', 'sub': 'Guide su separazione delle tracce, riconoscimento degli accordi e produzione musicale con IA per Mac e Windows',
         'read_more': 'Leggi tutto →', 'min': 'min di lettura', 'home': 'Home', 'blog': 'Blog',
     },
 }
@@ -187,7 +187,7 @@ def build(lang):
     # hreflang
     p = re.sub(r'(?:\s*<link rel="alternate" hreflang="[^"]+" href="[^"]+">)+', "\n"+hreflang_block(), p, count=1)
     # JSON-LD Blog + Breadcrumb
-    p = p.replace('"description": "Guides and tips on stem separation, chord detection, BPM analysis and AI music production for Mac.",',
+    p = p.replace('"description": "Guides and tips on stem separation, chord detection, BPM analysis and AI music production for Mac and Windows.",',
                   f'"description": "{esc_attr(c["schema_desc"])}",')
     p = p.replace('"inLanguage": "en"', f'"inLanguage": "{lang}"')
     p = p.replace('"name": "Home", "item": "https://voxomix.com/'+lang+'/"',
