@@ -25,6 +25,8 @@ URL kalıbı: TR = `https://voxomix.com/blog/<tr>` · diğerleri = `https://voxo
 | Şarkının üzerine kendi sesini kaydetme (kayıt kanalı + gecikme) | sarkinin-uzerine-ses-kaydetme | how-to-record-your-voice-over-a-song | como-grabar-tu-voz-sobre-una-cancion | senregistrer-sur-une-chanson | eigene-stimme-ueber-einen-song-aufnehmen | registrare-la-voce-su-una-canzone |
 | Şarkının akorlarını transpoze etme (yarım ses sayma + kapo + yeni tonda akorlar) | sarkinin-akorlarini-transpoze-etme | how-to-transpose-the-chords-of-a-song | como-transportar-los-acordes-de-una-cancion | transposer-les-accords-dune-chanson | akkorde-eines-songs-transponieren | trasportare-gli-accordi-di-una-canzone |
 | Gitar akort etme (standart akort + şarkıya göre akort, yarım ses pes) | gitar-akort-etme | how-to-tune-a-guitar | como-afinar-la-guitarra | accorder-sa-guitare | gitarre-stimmen | come-accordare-la-chitarra |
+| Şarkının gitar ritmini çıkarma (strumming / aşağı-yukarı vuruş) | sarkinin-gitar-ritmini-cikarma | how-to-figure-out-the-strumming-pattern-of-a-song | como-sacar-el-rasgueo-de-una-cancion | trouver-la-rythmique-guitare-dune-chanson | schlagmuster-eines-songs-herausfinden | capire-lo-strumming-di-una-canzone |
+| Şarkının melodisini kulaktan çıkarma (mırıldanma, ton, ilk nota, melodi eğrisi, akorla kontrol) | sarkinin-melodisini-kulaktan-cikarma | how-to-figure-out-the-melody-of-a-song-by-ear | como-sacar-la-melodia-de-una-cancion | trouver-la-melodie-dune-chanson-a-loreille | melodie-eines-songs-heraushoeren | capire-la-melodia-di-una-canzone-a-orecchio |
 
 ## og:locale
 tr→tr_TR · en→en_US · es→es_ES · fr→fr_FR · de→de_DE · it→it_IT

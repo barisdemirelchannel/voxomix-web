@@ -12,6 +12,9 @@ LOCALE = {'es': 'es_ES', 'fr': 'fr_FR', 'de': 'de_DE', 'it': 'it_IT'}
 
 # Kart sırası = EN index sırası. (topic, slug-per-lang, category-key, read, date-per-lang)
 POSTS = [
+    {'key': 'sarkinin_melodisini_kula', 'read': 8,
+     'slug': {'es': 'como-sacar-la-melodia-de-una-cancion', 'fr': 'trouver-la-melodie-dune-chanson-a-loreille', 'de': 'melodie-eines-songs-heraushoeren', 'it': 'capire-la-melodia-di-una-canzone-a-orecchio'},
+     'date': {'es': '22 de diciembre de 2026', 'fr': '22 décembre 2026', 'de': '22. Dezember 2026', 'it': '22 dicembre 2026'}},
     {'key': 'gitar_akort_etme', 'read': 8,
      'slug': {'es': 'como-afinar-la-guitarra', 'fr': 'accorder-sa-guitare', 'de': 'gitarre-stimmen', 'it': 'come-accordare-la-chitarra'},
      'date': {'es': '9 de diciembre de 2026', 'fr': '9 décembre 2026', 'de': '9. Dezember 2026', 'it': '9 dicembre 2026'}},
@@ -73,6 +76,7 @@ POSTS = [
 
 # category-key -> per-lang label
 CAT = {
+    'sarkinin_melodisini_kula': {'es': 'Guía', 'fr': 'Guide', 'de': 'Guide', 'it': 'Guida'},
     'gitar_akort_etme': {'es': 'Guía', 'fr': 'Guide', 'de': 'Guide', 'it': 'Guida'},
     'sarkinin_akorlarini_tran': {'es': 'Guía', 'fr': 'Guide', 'de': 'Guide', 'it': 'Guida'},
     'sarkinin_uzerine_ses_kay': {'es': 'Guía', 'fr': 'Guide', 'de': 'Guide', 'it': 'Guida'},
