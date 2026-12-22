@@ -9,11 +9,18 @@ lines = open(f"{WEB}/assets/i18n.js", encoding="utf-8").read().split("\n")
 en_start = next(i for i,l in enumerate(lines) if re.match(r'\s*en:\s*\{', l))
 en = {}
 val_re = re.compile(r"^\s*'([a-zA-Z0-9_.]+)'\s*:\s*'((?:\\.|[^'\\])*)'\s*,?\s*$")
-for l in lines[en_start+1:]:
-    if re.match(r'^\s*\}\s*$', l): break
+# 22.12.2026 DÜZELTME: eski bitiş koşulu `^\s*\}\s*$` idi; `en` bloğu `  },` ile
+# (virgüllü) kapandığı için EŞLEŞMİYORDU → döngü es/fr/de/it bloklarını da okuyup
+# İngilizce değerleri İTALYANCA'yla eziyordu ve en/index.html İtalyanca bake ediliyordu.
+# prerender-lang.py'deki süslü-parantez derinliği yöntemiyle aynı hâle getirildi.
+depth = 0
+for l in lines[en_start:]:
+    depth += l.count("{") - l.count("}")
     m = val_re.match(l)
     if m:
         en[m.group(1)] = m.group(2).replace("\\'","'").replace('\\"','"').replace("\\\\","\\")
+    if depth <= 0 and "}" in l and m is None and l.strip().startswith("}"):
+        break
 page = open(f"{WEB}/en/index.html", encoding="utf-8").read()
 def repl_html(m):
     return (m.group(1)+en[m.group(3)]+m.group(5)) if m.group(3) in en else m.group(0)
