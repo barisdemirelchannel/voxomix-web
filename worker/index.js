@@ -95,6 +95,11 @@ async function count(request, url, env, os, version) {
  * önyüklemesi, yarıda kalanın sürdürülmesi ve birkaç baytlık yoklama sayılmaz.
  * ?cb=… ile yapılan elle doğrulama da sayılmaz.
  *
+ * Ek kural, SAHTE CHROME: botların bir kısmı kendini Chrome diye tanıtır. Gerçek
+ * Chrome 80+ (Edge, Opera, Brave de) HTTPS'te her istekte Sec-Fetch-Mode yollar,
+ * <a download> tıklamasında da (ölçüldü: navigate). Başlık yoksa istek Chrome'dan
+ * değildir. Safari ve Firefox'ta ölçülmedi; onlara uygulanmaz, sayılırlar.
+ *
  * Yönlendirme HERKESE aynen yapılır; ayıklama yalnız hangi ön ekle yazılacağını
  * seçer. Şüphede kalınan istek SAYILIR.
  *
@@ -108,6 +113,9 @@ function isRealDownload(request, url) {
 
   const ua = request.headers.get('User-Agent') || '';
   if (!ua || TOOL_UA.test(ua) || BOT_UA.test(ua)) return false;
+
+  const chrome = /\bChrome\/(\d+)/.exec(ua);
+  if (chrome && Number(chrome[1]) >= 80 && !request.headers.get('Sec-Fetch-Mode')) return false;
 
   const purpose = `${request.headers.get('Sec-Purpose') || ''} ${request.headers.get('Purpose') || ''}`;
   if (/prefetch|prerender/i.test(purpose)) return false;
