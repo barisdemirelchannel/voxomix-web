@@ -74,17 +74,51 @@ async function resolveAsset(os) {
  * KV bağlı değilse sessizce atlanır → Worker KV olmadan da çalışır.
  * Sınır: ücretsiz planda 1.000 KV yazma/gün. Aşılırsa sayım düşer, indirme
  * etkilenmez; o hacme gelinirse Workers Analytics Engine'e geçilmeli. */
-async function count(env, os, version) {
+async function count(request, url, env, os, version) {
   if (!env.DOWNLOADS) return;
   try {
+    const prefix = isRealDownload(request, url) ? 'dl' : 'dlx';
     const now = new Date();
-    const key = `dl:${now.toISOString().slice(0, 10)}:${os}:${version || 'unknown'}:${crypto.randomUUID()}`;
+    const key = `${prefix}:${now.toISOString().slice(0, 10)}:${os}:${version || 'unknown'}:${crypto.randomUUID()}`;
     await env.DOWNLOADS.put(key, now.toISOString(), {
       expirationTtl: 60 * 60 * 24 * 400, // ~13 ay
     });
   } catch {
     // Sayım asla indirmeyi engellememeli.
   }
+}
+
+/* GERÇEK İNDİRME Mİ? (2026-12-22) — `dl:` gerçek indirme, `dlx:` ayıklanan istek.
+ *
+ * Kurallar michord.com sayacıyla aynı, iki sitenin sayısı karşılaştırılabilsin:
+ * bot, komut satırı aracı (curl — kendi denemelerimiz de), HEAD, tarayıcının
+ * önyüklemesi, yarıda kalanın sürdürülmesi ve birkaç baytlık yoklama sayılmaz.
+ * ?cb=… ile yapılan elle doğrulama da sayılmaz.
+ *
+ * Yönlendirme HERKESE aynen yapılır; ayıklama yalnız hangi ön ekle yazılacağını
+ * seçer. Şüphede kalınan istek SAYILIR.
+ *
+ * ⚠️ GİZLİLİK: tarayıcı kimliği yalnız o an okunur, HİÇBİR YERE yazılmaz; ayıklama
+ * sebebi de anahtara konmaz. gizlilik.html "yalnızca zaman damgası tutulur" diyor. */
+const TOOL_UA = /curl|wget|python|httpie|go-http|java\/|okhttp|libwww|axios|node-fetch|undici|powershell/i;
+const BOT_UA = /bot|crawl|spider|slurp|preview|monitor|uptime|headless|lighthouse|facebookexternalhit|embed/i;
+
+function isRealDownload(request, url) {
+  if (request.method !== 'GET' || url.searchParams.has('cb')) return false;
+
+  const ua = request.headers.get('User-Agent') || '';
+  if (!ua || TOOL_UA.test(ua) || BOT_UA.test(ua)) return false;
+
+  const purpose = `${request.headers.get('Sec-Purpose') || ''} ${request.headers.get('Purpose') || ''}`;
+  if (/prefetch|prerender/i.test(purpose)) return false;
+
+  const range = request.headers.get('Range');
+  if (range) {
+    const m = /^bytes=(\d*)-(\d*)/.exec(range.trim());
+    if (!m || m[1] !== '0') return false;                      // kaldığı yerden sürdürme
+    if (m[2] !== '' && Number(m[2]) < 1048576) return false;   // 0-1 gibi minik yoklama
+  }
+  return true;
 }
 
 function redirect(url, extra = {}) {
@@ -133,7 +167,7 @@ export default {
       const asset = await resolveAsset(os);
       if (!asset) return redirect(FALLBACK);
 
-      ctx.waitUntil(count(env, os, asset.version));
+      ctx.waitUntil(count(request, url, env, os, asset.version));
       return redirect(asset.url, { 'X-VoxoMix-Version': asset.version || '' });
     }
 
